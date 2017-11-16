@@ -11,4 +11,5 @@
 11. Check base user memory if re-using old PAR file. Should be 280000.
 
 _Warning: file browser is on client level but report 7-42 is on server level._
-_Warning: tabs with less than 3 links don’t show, check all passwords._
+
+_Warning: tabs with fewer than 3 links don’t show, check all passwords._
