@@ -1,6 +1,6 @@
 ### Installation
 
-[Install the Creditline server](http://www.911software.com/License.htm) and use the Creditline option on the ABC Client installer. To configure the user interface, use the ABC version of `CLCUI.ini` in the [Downloads section](./creditline#downloads). Save it to `\911\BIN\` after installing Creditline server.
+[Install the Creditline server](http://www.911software.com/License.htm) and use the Creditline option on the ABC Client installer. To configure the user interface, use the ABC version of [`CLCUI.ini`](./creditline#downloads). Save it to `\911\BIN\` after installing Creditline server.
 
 ### Test system
 
@@ -32,8 +32,8 @@ Crashing problem `in CLCUI.EXE`, the card processing module on the client, may b
 
 1. Settle current batch
 2. Download and install server from: https://www.911software.com/downloads/
-3. Download `CLCUI.ini` (below) to `\911\BIN` on server. This installs our user interface settings.
-4. Close ABC Client. Copy `clc.dll` and `CLCAPIW2.dll` from `\911\BIN` on server to `\ABC Software\Client4` on all ABC users. Or download from links below.
+3. Download [`CLCUI.ini`](./creditline#downloads) to `\911\BIN` on server. This installs our user interface settings.
+4. Close ABC Client. Copy [`clc.dll`](./creditline#downloads) and [`CLCAPIW2.dll`](./creditline#downloads) from `\911\BIN` on server to `\ABC Software\Client4` on all ABC users. Or download from links below.
 5. Run a test transaction through ABC card processing.
 
 ### Downloads
