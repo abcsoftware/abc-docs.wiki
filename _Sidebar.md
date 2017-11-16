@@ -16,7 +16,7 @@
 * [SyncBack](./syncback)
 * [RS232 transfer](./rs232-transfer)
 * [Remote sync](./remote-sync)
-* [Adding custom lookups](./)
+* [Adding custom lookups](./adding-custom-lookups)
     - [DittoDat lookups](./)
     - [Predefined lookups](./)
 * [Master directories](./)
