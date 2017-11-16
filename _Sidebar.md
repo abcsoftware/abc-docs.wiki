@@ -2,7 +2,7 @@
     - [ABC ports](./abc-ports)
     - [Credit card processing](./credit-card-processing)
         - [Creditline](./creditline)
-        - [Merchantware Paylink (obsolete)](./)
+        - [Merchantware Paylink (obsolete)](./merchantware-paylink)
         - [Cayan and Genius](./)
     - [Error codes](./)
     - [How to upgrade to v14](./)
