@@ -13,7 +13,7 @@
     - [Receipt printers](./receipt-printers)
     - [Card readers](./card-readers)
 * [Printers](./printers)
-* [SyncBack Pro](./)
+* [SyncBack Pro](./syncback)
 * [Programmer tools](./)
 * [RS232 transfer](./)
 * [Downloads](./)
