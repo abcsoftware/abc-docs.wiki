@@ -15,7 +15,7 @@
 * [Printers](./printers)
 * [SyncBack](./syncback)
 * [RS232 transfer](./rs232-transfer)
-* [Downloads](./)
+* [Downloads](./downloads)
     - [Version 14](./)
     - [Version 15](./)
     - [Version 16](./)
