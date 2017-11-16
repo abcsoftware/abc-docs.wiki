@@ -6,31 +6,25 @@ Create a port above 100 on the ABC server. Point it to the correct COM port on t
 
 Configure a printer driver in the `'P` screen. Set the correct port number.
 
-For Logic Controls pole displays these fields are required:
+### Logic Controls pole display fields
+|Field|Value       |
+|----:|-----------:|
+|02   |017020016000|
+|03   |017020016020|
+|18   |020         |
+|20   |031         |
 
-**02.** 017020016000
+### CD5220 pole display fields
 
-**03.** 017020016020
-
-**18.** 020
-
-**20.** 031
-
-For CD5220 pole displays these fields are required:
-
-**02.** 027081065
-
-**03.** 027081066
-
-**05.** 027081068
-
-**18.** 020
-
-**20.** 012
-
-**24.** 027061049
-
-**25.** 027061050
+|Field|Value    |
+|----:|--------:|
+|02   |027081065|
+|03   |027081066|
+|05   |027081068|
+|18   |020      |
+|20   |012      |
+|24   |027061049|
+|25   |027061050|
 
 Set the pole display device number in the `'T` screen.
 
