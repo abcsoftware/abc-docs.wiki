@@ -17,7 +17,7 @@
 * [RS232 transfer](./rs232-transfer)
 * [Remote sync](./remote-sync)
 * [Adding custom lookups](./adding-custom-lookups)
-    - [DittoDat lookups](./)
+    - [DittoDat lookups](./ditto-date-lookups)
     - [Predefined lookups](./)
 * [Master directories](./)
 * [Bank balancing](./)
