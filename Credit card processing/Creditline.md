@@ -14,7 +14,7 @@ To enable batch settlement you will need to have a licensed copy of `CCV_INFO.DA
 
 ### Configuration
 
-Share the `\911` folder on the server with read/write access for the workstations. Configure the CardProcessing record in the zero screen. Import the attached `cardprocess.742` file if you need the file structure. Set the server name as needed, referencing the shared location of the `911` folder.
+Share the `\911` folder on the server with read/write access for the workstations. Configure the CardProcessing record in the zero screen. Import [`cardprocess.742`](./creditline#downloads)file if you need the file structure. Set the server name as needed, referencing the shared location of the `911` folder.
 
 On the client, configure `Settings > Advanced Setup Options > Credit Card Processing` on each client. Be sure to select a company.
 
@@ -38,7 +38,7 @@ Crashing problem `in CLCUI.EXE`, the card processing module on the client, may b
 
 ### Downloads
 
-* [cardpro.742](http://www.abcsoftware.us/downloads/cardpro.742)
+* [cardprocess.742](http://www.abcsoftware.us/downloads/cardpro.742)
 * [CLCUI.ini](http://www.abcsoftware.us/downloads/CLCUI.ini)
 * [clc.dll](http://www.abcsoftware.us/downloads/clc.dll)
 * [CLCAPIW2.dll](http://www.abcsoftware.us/downloads/CLCAPIW2.dll)
