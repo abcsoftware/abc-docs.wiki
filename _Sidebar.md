@@ -11,7 +11,7 @@
     - [Cash drawers](./cash-drawers)
     - [Pole displays](./pole-displays)
     - [Receipt printers](./receipt-printers)
-    - [Card readers](./)
+    - [Card readers](./card-readers)
 * [Printers](./)
 * [SyncBack Pro](./)
 * [Programmer tools](./)
