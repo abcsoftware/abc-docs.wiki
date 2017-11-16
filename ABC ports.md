@@ -1,6 +1,6 @@
 ABC ports are created and edited in the `` `(accent) I`` screen. The ABC server must be restarted for changes to take effect. Most ports are used to communicate between the server and clients, although in some cases they are used to communicate between two servers. Ports communicate in pairs. There is a port setup at each end of the link. Client-side ports are not editable.
 
-#### Server-side ports
+### Server-side ports
 
 There are two ports automatically created on the server for each timeshare user.
 
@@ -8,14 +8,14 @@ The **console port** is the user number multiplied by 2, and is routed to port 1
 
 The **printer port** is the user number multiplied by 2, plus 1, and is routed to port 18 on the client.
 
-User server port numbers above 100 for other ports such as receipt printers, cash drawers and pole displays.
+Use server port numbers above 100 for other ports such as receipt printers, cash drawers and pole displays.
 
 * Some common port types
   - Type 7 – Netbios
   - Type 11 – UDP (the default for Client 4)
   - Type 14 – Named port on server
 
-#### Client-side ports
+### Client-side ports
 
 Here is a list of standard port numbers available in Client 4. Use them when setting up custom ports above 100. Enter the client-side port number on the Address line, in Port#.
 
