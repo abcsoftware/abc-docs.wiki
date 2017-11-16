@@ -2,6 +2,8 @@
     - [ABC ports](./)
     - [Credit card processing](./)
         - [Creditline](./)
+        - [Merchantware Paylink (obsolete)](./)
+        - [Cayan and Genius](./)
     - [Error codes](./)
     - [How to upgrade to v14](./)
     - [POS devices](./)
