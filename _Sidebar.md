@@ -15,7 +15,7 @@
 * [Printers](./printers)
 * [SyncBack](./syncback)
 * [RS232 transfer](./rs232-transfer)
-* [Remote sync](./)
+* [Remote sync](./remote-sync)
 * [Adding custom lookups](./)
     - [DittoDat lookups](./)
     - [Predefined lookups](./)
