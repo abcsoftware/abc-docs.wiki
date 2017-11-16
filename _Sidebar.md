@@ -1,7 +1,7 @@
 * [Tech support home](./)
     - [ABC ports](./abc-ports)
     - [Credit card processing](./credit-card-processing)
-        - [Creditline](./credit-card-processing/creditline)
+        - [Creditline](./creditline)
         - [Merchantware Paylink (obsolete)](./)
         - [Cayan and Genius](./)
     - [Error codes](./)
