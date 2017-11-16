@@ -1,0 +1,34 @@
+PDF Creator is a free PDF printer with an API that allowed access for PDF functionality in ABC. In the past it was included with ABC Client 4 installers. Version 14 auto-configures it for PDF creation when present. Version 15 auto-configures if for both PDF creation and emailing.
+
+We have removed it in recent versions of ABC Client 4 installers because it is blocked by most anti-virus software. PDF Creator includes bundled ad-ware. ABC's client installer automatically installed it without that annoyance. You can still download and install it manually by turning off anti-virus software temporarily, or excluding a folder from AV scans. Be sure to uncheck any adware options.
+
+You may want to use a different PDF printer in ABC. To work with ABC, a PDF printer needs to be able to automatically name the PDF to the document name, save it to a specified folder without prompting the user, and not open it.
+
+## WIN2PDF
+
+WIN2PDF can be configured to function with ABC, and is quite fast.
+
+### Using WIN2PDF
+
+1. Download and install [WIN2PDF](http://download.win2pdf.com/w2pdf_setup.exe).
+2. In `ABC Client Settings > Advanced Setup Options`, uncheck "Auto Configure PDF Creator".
+3. In `ABC Client Settings > Printer Settings > PDF Printer`, select the WIN2PDF printer.
+4. Click the PDF link on an invoice. In the WIN2PDF save dialog, browse to `Documents\My ABC Files\PDFs`. Click the "PDF Options" button. On the "Document" tab, check "Auto-name Files". Check "Include Document Title". Uncheck the remaining options. Click "OK", and save the file.
+5. The trial version appends an advertising page. License WIN2PDF, and you're done.
+
+## PDF Machine
+
+PDF Machine has a free version, but when we do a no next action it takes us into the licensed category. It continues to work, but with a banner on the output PDFs.
+
+Install PDF Machine. (Note, if doing a re-install for an existing license, download and license versions must match.)
+
+### Using PDF Machine
+
+1. Do printer properties on the driver. Click `Preferences > Options`.
+2. On the general selection, set filename to `pdfmachine.pdf`. Choose to save a copy of the generated PDF to `\documents\My ABC Files\PDFs\`.
+3. Set filename to `{DOC}.pdf`.
+4. Uncheck all the selections on the bottom.
+5. Click next action on the left and set Next Action to "No next action".
+6. Click "OK".
+7. In `ABC Client Settings > Advanced Setup Options`, uncheck "Auto-configure PDF Creator".
+8. In `ABC Client Settings > Printer Settings > PDF Printer`, select the PDF Machine printer.
