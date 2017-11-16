@@ -1,5 +1,3 @@
-## Tech support home
-
 #### Welcome to the ABC Accounting support wiki.
 
 We support our products!
