@@ -9,18 +9,27 @@ Configure a printer driver in the `'P` screen. Set the correct port number.
 For Logic Controls pole displays these fields are required:
 
 **02.** 017020016000
+
 **03.** 017020016020
+
 **18.** 020
+
 **20.** 031
 
 For CD5220 pole displays these fields are required:
 
 **02.** 027081065
+
 **03.** 027081066
+
 **05.** 027081068
+
 **18.** 020
+
 **20.** 012
+
 **24.** 027061049
+
 **25.** 027061050
 
 Set the pole display device number in the `'T` screen.
