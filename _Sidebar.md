@@ -18,7 +18,7 @@
 * [Remote sync](./remote-sync)
 * [Adding custom lookups](./adding-custom-lookups)
     - [DittoDat lookups](./ditto-date-lookups)
-    - [Predefined lookups](./)
+    - [Predefined lookups](./predefined-lookups)
 * [Master directories](./)
 * [Bank balancing](./)
 * [UPS Worldship interface](./)
