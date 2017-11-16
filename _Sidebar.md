@@ -12,7 +12,7 @@
     - [Pole displays](./pole-displays)
     - [Receipt printers](./receipt-printers)
     - [Card readers](./card-readers)
-* [Printers](./)
+* [Printers](./printers)
 * [SyncBack Pro](./)
 * [Programmer tools](./)
 * [RS232 transfer](./)
