@@ -14,7 +14,6 @@
     - [Card readers](./card-readers)
 * [Printers](./printers)
 * [SyncBack](./syncback)
-* [Programmer tools](./)
 * [RS232 transfer](./)
 * [Downloads](./)
     - [Version 14](./)
