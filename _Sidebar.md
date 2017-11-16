@@ -5,7 +5,7 @@
         - [Merchantware Paylink (obsolete)](./merchantware-paylink)
         - [Cayan and Genius](./cayan-and-genius)
     - [Error codes](./)
-    - [How to upgrade to v14](./)
+    - [How to upgrade to v14](./how-to-upgrade-to-v14)
     - [POS devices](./)
         - [Bar code readers](./)
         - [Cash drawers](./)
