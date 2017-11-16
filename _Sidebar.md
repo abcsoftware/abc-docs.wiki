@@ -19,7 +19,7 @@
 * [Adding custom lookups](./adding-custom-lookups)
     - [DittoDat lookups](./ditto-date-lookups)
     - [Predefined lookups](./predefined-lookups)
-* [Master directories](./)
+* [Master directories](./master-directories)
 * [Bank balancing](./)
 * [UPS Worldship interface](./)
 * [Browser reports](./)
