@@ -9,7 +9,7 @@
     - [POS devices](./pos-devices)
         - [Bar code readers](./bar-code-readers)
         - [Cash drawers](./cash-drawers)
-        - [Pole displays](./)
+        - [Pole displays](./pole-displays)
         - [Receipt printers](./)
         - [Card readers](./)
     - [Printers](./)
