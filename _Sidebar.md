@@ -3,7 +3,7 @@
     - [Credit card processing](./credit-card-processing)
         - [Creditline](./creditline)
         - [Merchantware Paylink (obsolete)](./merchantware-paylink)
-        - [Cayan and Genius](./)
+        - [Cayan and Genius](./cayan-and-genius)
     - [Error codes](./)
     - [How to upgrade to v14](./)
     - [POS devices](./)
