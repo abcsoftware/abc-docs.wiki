@@ -4,7 +4,7 @@
     - [Creditline](./creditline)
     - [Merchantware Paylink (obsolete)](./merchantware-paylink)
     - [Cayan and Genius](./cayan-and-genius)
-* [Error codes](./)
+* [Error codes](./error-codes)
 * [How to upgrade to v14](./how-to-upgrade-to-v14)
 * [POS devices](./pos-devices)
     - [Bar code readers](./bar-code-readers)
