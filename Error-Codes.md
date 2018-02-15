@@ -17,8 +17,13 @@ Error | Description        |        Problems/Solutions
  L | Error loading network module        |  The net???.exp file specified by net# in par file is missing, read only, or in use.
  M | Error resizing memory segment (usually insufficient memory)      |  ABC searches for expanded memory and if found tries to load completely into expanded. If you have a little expanded memory, get rid of it.  Otherwise may need RAM upgrade
  N | Error allocating memory segment
+
+## Authorization Error Codes
+
+Error | Description        |        Problems/Solutions
+------|---------------------|----------------------------------------------------------------------------------------------
 AAAAAAAAAAAA | Network drivers not loaded |  When running on a network, ABC communicates through NETBIOS or NETBEUI.  This is missing
-12 characters | Program not authorized   |   Network card or motherboard has change, network messed up, or its been ilegally copied
+12 characters | Program not authorized   |   Network card or motherboard has changed, the network was messed up, or the program has been illegally copied.
 
 ## Procedural code Errors
 #### These happen when starting or running ABC.
