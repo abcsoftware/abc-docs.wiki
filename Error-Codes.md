@@ -1,3 +1,90 @@
+## ABC Application Manager error codes
+#### These errors happen only when starting ABC.
+
+Error | Description        |        Problems/Solutions
+------|---------------------|-----------------------------------------------------------------------------------------------------
+ A | Can't open file in command line     |  A file you typed or used in a batch file to start ABC is misspelled or missing.
+ B | Can't open keystrokes pointer file  |  The "Keys" line in the parameters file is set for an invalid subdirectory.
+ C | Can't create/save keystrokes file   |  Your keystrokes will not be saved this session.  Won't have them for diagnostic use.
+ D | Can't read keystrokes pointer file  |  Something is hindering access to the ABCKEY.00 file.  Key files won't increment right.
+ E | Can't write keystrokes ptr file     |  Something is hindering access to the ABCKEY.00 file.  Key files won't increment right.
+ F | Error closing pointer file          |  Something is hindering access to the ABCKEY.00 file.  Key files won't increment right.
+ G | Error creating keystrokes file      |  Name too long >16, ver9.46 >80, directory doesn't exist, or no write access.
+ H | Error loading program module        |
+ I | Real mode disk buffer too small     |  Likely a result of too little conventional memory free
+ J | Real mode network buffer too small  |  At a dos prompt issue the following command: set abcswitch=-callbufs 64
+ K | Error reading keystroke file or wrong time share configuration for keystroke playback    |  This error is only ever seen when replaying keystrokes (for debuging use.)
+ L | Error loading network module        |  The net???.exp file specified by net# in par file is missing, read only, or in use.
+ M | Error resizing memory segment (usually insufficient memory)      |  ABC searches for expanded memory and if found tries to load completely into expanded. If you have a little expanded memory, get rid of it.  Otherwise may need RAM upgrade
+ N | Error allocating memory segment
+AAAAAAAAAAAA | Network drivers not loaded |  When running on a network, ABC communicates through NETBIOS or NETBEUI.  This is missing
+12 characters | Program not authorized   |   Network card or motherboard has change, network messed up, or its been ilegally copied
+
+## Procedural code Errors
+#### These happen when starting or running ABC.
+ 
+Error | Description        |        Problems/Solutions
+------|---------------------|-----------------------------------------------------------------------------------------------------
+AB  1 | Disk error                      |   Generally caused by hard drive problems.  May mean replacing hard drive.  See also AG
+AC  2 | Directory block is full         |   You may need to allocate more data blocks.  This requires packing the data.
+AD  3 | Out of memory
+AE  4 | Record is too long              |   The record you are working with is too big for ABC. Verify 813 reports 42 Sectors/Blk
+AF  5 | Allocated data file is full     |   Allocate more space to file with WUTLCHGDIR if you KNOW what your doing!!!
+AG  6 | Disk Error (on write-read)      |   Data file is not readable, read only, or its in use by a 2nd copy of ABC or a net user
+AH  7 | Function Call Error             |   Generally the result of a program bug.
+AI  8 | Type Mismatch Error             |   Generally the result of a program bug.
+AJ  9 | No File Open
+AK 10 | Device not responding           |   Mostly seen when trying to print to a print that is turned off or off-line.
+AL 11 | Printer in use                  |   The given terminal prematurely aborted a print job.  Have them print something 1st.
+AM 12 | Compile Error                   |   An invalid program string was used w Ctrl-K or Ctrl-C on Ctrl-C pressed inadvertantly
+AN 13 | Floppy disk error
+AO 14 | Compile Error in                |   An invalid program string was used w Ctrl-K or Ctrl-C on Ctrl-C pressed inadvertantly
+AP 15 | Long String Error               |   A program problem is trying to put too many characters into on field or variable.
+AQ 16 | Record too long for data block  |   On old programs may mean an upgrade to a larger block format is needed.
+AR 17 | 
+AS 18 | 
+AT 19 | 
+AU 20 | 
+AV 21 | 
+AW 22 | 
+AX 23 | 
+AY 24 | 
+Aa 32 | Net Request Timeout             |   This error is only seen on network installations of ABC
+Ab 33 | Net Retry Error                 |   This error is only seen on network installations of ABC
+Ac 34 | Net Send Timeout                |   This error is only seen on network installations of ABC
+Ad 35 | RS Retry Error                  |   This error usually relates to modems. Was communicating but too many retries
+Ae 36 | RS Request Timeout              |   This error usually relates to modems. Cannot communicate with remote computer
+Af 37 | Network Printer Timeout
+Ag 38 | Disk Read Error
+Ah 39 | Disk Write Error
+Ai 40 | Out of Scat Memory              |   Too big a sort on a report.  System may need more RAM or you can limit your ranges
+Aj 41 | Out of Cram Memory
+Ak 42 | Timeout Error
+Al 43 | Overflow Error                  |   The system tried to put too big a # in a field.  Often results from 1 sided activity
+Am 44 | Port# ? Overflowed
+An 45 | I/O Stop Table 'IOSTOPTBL' Overflowed |
+Ao 46 | Invalid indirect address |
+Aq 48 | Fax error |
+Ar 49 | Capture timeout |
+As 50 | File character does not exist |
+At 51 | Incomplete code on Begin Track |    This data file is too old for this ABC.EXE file.  Fix data file with a recent 813. Also! Seemingly supercedes error 6.  Happens in V8 when a wrong offset is specified!
+Au 52 | Bad input screen |
+Av 53 | Not enough disk buffers         |   This error can be a result of a master directory accessing an invalid directory. Also seen do to trying to come into a file with a block size mismatch
+Aw 54 | Device missing in disk map      |   This error means a necesary "Disk" line is missing in the parameters file. Also check for lowercase letters in the device line.
+55 |
+56 | To many Master Directory Files (9530)
+
+
+Error Level if Program Aborts
+  1- 99 cram Error number 1-99 Documented in global 45
+101-126 Single letter codes A to Z
+128-207 Net Bios Error codes 256 to 335
+
+    253 Needs to Be validated
+    254 Net Bios (NetBeui,TCP) not set up
+
+
+
 ## System Error Codes
 
 The following table provides a list of system error codes.
