@@ -28,6 +28,25 @@ Crashing problem `in CLCUI.EXE`, the card processing module on the client, may b
 * [Worldpay](https://tf.lynk-systems.com/index.htm)
 * [FDC North](https://vxn.datawire.net/index.htm)
 
+### March 1, 2018 update, enabling TLS 1.2
+1. On Windows 7 or Server 2008 R2 [enable TLS 1.2](http://911software.com/credit_card_processing_software/index.php?title=TLS_1.2_SHA-2_Compliance)
+2. Upgrade to the latest version of CreditLine server.
+3. Edit the `\911\Data\911_CCV.ini` uncommenting `MaskAccountNumberStyle` and set it to 3.
+```
+;============================================
+; MASK ACCOUNTNUMBER STYLE SETTINGS
+;--------------------------------------------
+;Mask the account number of all cards
+;values: 1=Mask all except the last 4 digits, 2=Mask the digits between the beginning 6 and last 4,
+;3=Mask the digits between the beginning 2 and last 4.
+;default: 1
+MaskAccountNumberStyle =3
+;--------------------------------------------
+; END MASK ACCOUNT NUMBER STYLE SETTINGS
+;============================================
+```
+4. Reload the configuration CreditLine Manager > Configuration > Reload Configuration.
+
 ### November 24, 2014 update, how to install 4.1.3 for MC mandate
 
 1. Settle current batch
