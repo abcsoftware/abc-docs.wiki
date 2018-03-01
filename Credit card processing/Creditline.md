@@ -31,7 +31,7 @@ Crashing problem `in CLCUI.EXE`, the card processing module on the client, may b
 ### March 1, 2018 update, enabling TLS 1.2
 1. On Windows 7 or Server 2008 R2 [enable TLS 1.2](http://911software.com/credit_card_processing_software/index.php?title=TLS_1.2_SHA-2_Compliance)
 2. Upgrade to the latest version of CreditLine server.
-3. Edit the `\911\Data\911_CCV.ini` uncommenting `MaskAccountNumberStyle` and set it to 3.
+3. Edit the `\911\Data\911_CCV.ini` uncommenting `MaskAccountNumberStyle` and set it to 3. This is necessary because CreditLine Version 2017-08-31 4.1.3 Build 1186.27 SP3 and later default to masking all but the last 4 numbers making it impossible for ABC to detect card type.
 ```
 ;============================================
 ; MASK ACCOUNTNUMBER STYLE SETTINGS
