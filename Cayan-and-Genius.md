@@ -27,11 +27,11 @@ For an off-site server, forward port 8080 to the Genius device. Allow connection
 You can test communication to the device by entering `http://<ip address>:8080/v1/pos?Action=GetSignature&RequestID=1&Title=Test&Format=JSON` into a browser on the server. It should request a signature and return data when you sign and press "Accept".
 
 ### March 1, 2018 update, enabling TLS 1.2
-# On the Server:
+#### On the Server:
 1. On Windows 7 or Server 2008 R2 [enable TLS 1.2](http://911software.com/credit_card_processing_software/index.php?title=TLS_1.2_SHA-2_Compliance). Here is an easy [fix from Microsoft](https://support.microsoft.com/en-us/help/3140245/update-to-enable-tls-1-1-and-tls-1-2-as-a-default-secure-protocols-in) to auto enable newer versions of TLS in Windows 7.
 2. Install the latest [ABC Server dlls for you version](https://www.abcsoftware.us/Tools/DLLs/Version15)
 
-# On the Clients:
+#### On the Clients:
 * Windows 8 and newer are already good to go.
 * On Windows 7 
   * Follow step one in the server section.
