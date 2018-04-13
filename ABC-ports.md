@@ -17,7 +17,7 @@ Use server port numbers above 100 for other ports such as receipt printers, cash
 
 ### Client-side ports
 
-Here is a list of standard port numbers available in Client 4. Use them when setting up custom ports above 100. Enter the client-side port number on the Address line, in Port#.
+Here is a list of standard port numbers available in Client 4. Use them when setting up custom ports above 100. Enter the client-side port number on the Address line, in Port #.
 
 * 16 – console
 * 18 – printer M
