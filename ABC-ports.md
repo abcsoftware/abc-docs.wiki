@@ -8,7 +8,7 @@ The **console port** is the user number multiplied by 2, and is routed to port 1
 
 The **printer port** is the user number multiplied by 2, plus 1, and is routed to port 18 on the client.
 
-Use server port numbers above 100 for other ports such as receipt printers, cash drawers and pole displays.
+Use server port numbers above 100 for other ports such as receipt printers, cash drawers, and pole displays.
 
 * Some common port types
   - Type 7 – Netbios
