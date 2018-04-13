@@ -25,11 +25,11 @@ After installing SyncBack, you may import [these profiles](http://abcsoftware.us
 
 1. Unzip the folder and import profiles 1-3.
 2. Import the rest of the profiles.
-3. Right-click "1. ABC Daily Historical Backup" and choose "Modify".
+3. Right-click "1. ABC Daily Historical Backup" and choose "Modify."
 4. Click "Expert" (last item in the list on the left).
-5. Click "Log.
-6. Click "Email log".
-7. Enter the correct info in the "To", "From" and "Subject" fields.
+5. Click "Log."
+6. Click "Email log."
+7. Enter the correct info in the "To," "From," and "Subject" fields.
 8. Click "OK" (this will update the other profiles that also have emailing enabled).
 9. Enable profile "3. ABC Backup to Backup Server" and set the correct destination.
 10. Schedule the "ABC Backup (Scheduled - Historical)" group to run at the proper times.
