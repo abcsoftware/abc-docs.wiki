@@ -7,7 +7,7 @@
 7. Import `help14.742` and other 742 files from http://abcsoftware.us/version14.php. Check for custom images on WIN2 driver before importing `win-html.742`.
 8. Import field names for phone dialer. Can overwrite field required info in `` `X``.
 9. Set picture folder location. Use a shared location available to all clients.
-10. Set doc manager folder location. Use a shared location available to all clients.
+10. Set Doc Manager folder location. Use a shared location available to all clients.
 11. Check base user memory if re-using old PAR file. Should be 280000.
 
 _Warning: file browser is on client level but report 7-42 is on server level._
