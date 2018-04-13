@@ -13,7 +13,7 @@ Error | Description        |        Problems/Solutions
  H | Error loading program module        |
  I | Real mode disk buffer too small     |  Likely a result of too little conventional memory free
  J | Real mode network buffer too small  |  At a dos prompt issue the following command: set abcswitch=-callbufs 64
- K | Error reading keystroke file or wrong time share configuration for keystroke playback    |  This error is only ever seen when replaying keystrokes (for debuging use.)
+ K | Error reading keystroke file or wrong time share configuration for keystroke playback    |  This error is only ever seen when replaying keystrokes (for debugging use.)
  L | Error loading network module        |  The net???.exp file specified by net# in par file is missing, read only, or in use.
  M | Error resizing memory segment (usually insufficient memory)      |  ABC searches for expanded memory and if found tries to load completely into expanded. If you have a little expanded memory, get rid of it.  Otherwise may need RAM upgrade
  N | Error allocating memory segment
@@ -35,13 +35,13 @@ AC  2 | Directory block is full         |   You may need to allocate more data b
 AD  3 | Out of memory
 AE  4 | Record is too long              |   The record you are working with is too big for ABC. Verify 813 reports 42 Sectors/Blk
 AF  5 | Allocated data file is full     |   Allocate more space to file with WUTLCHGDIR if you KNOW what your doing!!!
-AG  6 | Disk Error (on write-read)      |   Data file is not readable, read only, or its in use by a 2nd copy of ABC or a net user
+AG  6 | Disk Error (on write-read)      |   Data file is not readable, read only, or its in use by a second copy of ABC or a net user
 AH  7 | Function Call Error             |   Generally the result of a program bug.
 AI  8 | Type Mismatch Error             |   Generally the result of a program bug.
 AJ  9 | No File Open
-AK 10 | Device not responding           |   Mostly seen when trying to print to a print that is turned off or off-line.
-AL 11 | Printer in use                  |   The given terminal prematurely aborted a print job.  Have them print something 1st.
-AM 12 | Compile Error                   |   An invalid program string was used w Ctrl-K or Ctrl-C on Ctrl-C pressed inadvertantly
+AK 10 | Device not responding           |   Mostly seen when trying to print to a printer that is turned off or off-line.
+AL 11 | Printer in use                  |   The given terminal prematurely aborted a print job.  Have them print something first.
+AM 12 | Compile Error                   |   An invalid program string was used w Ctrl-K or Ctrl-C on Ctrl-C pressed inadvertently
 AN 13 | Floppy disk error
 AO 14 | Compile Error in                |   An invalid program string was used w Ctrl-K or Ctrl-C on Ctrl-C pressed inadvertantly
 AP 15 | Long String Error               |   A program problem is trying to put too many characters into on field or variable.
@@ -65,7 +65,7 @@ Ah 39 | Disk Write Error
 Ai 40 | Out of Scat Memory              |   Too big a sort on a report.  System may need more RAM or you can limit your ranges
 Aj 41 | Out of Cram Memory
 Ak 42 | Timeout Error
-Al 43 | Overflow Error                  |   The system tried to put too big a # in a field.  Often results from 1 sided activity
+Al 43 | Overflow Error                  |   The system tried to put too big a # in a field.  Often results from one-sided activity
 Am 44 | Port# ? Overflowed
 An 45 | I/O Stop Table 'IOSTOPTBL' Overflowed |
 Ao 46 | Invalid indirect address |
