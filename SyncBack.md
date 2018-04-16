@@ -26,7 +26,7 @@ After installing SyncBack, you may import [these profiles](http://abcsoftware.us
 1. Unzip the folder and import profiles 1-3.
 2. Import the rest of the profiles.
 3. Right-click "1. ABC Daily Historical Backup" and choose "Modify."
-4. Click "Expert" (last item in the list on the left).
+4. Click "Export" (last item in the list on the left).
 5. Click "Log."
 6. Click "Email log."
 7. Enter the correct info in the "To," "From," and "Subject" fields.
