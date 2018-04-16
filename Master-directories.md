@@ -7,7 +7,7 @@ The ABC native database uses a tree directory structure. The standard installati
 3. Initialize your multi-file system by packing `empty.dat` into `01comp.dat`. This keeps the master directory at offset 0. Copy `empty.dat` to `00param.dat`, `00common.dat`, `00help.dat`, `00sort.dat`, `00invmas.dat` and `01audit.dat`. Make sure your `empty.dat` has a 25 block directory.
 4. Switch to the multiple file system. On the `W` screen use `Alt+Y`, `<space> P`, `01comp.dat`, offset 0.
 5. Set device Q to the packed data file.
-6. _Important!_ Set your `#Bfr` parameter to less than 500. This disables the "block directory".
+6. _Important!_ Set your `#Bfr` parameter to less than 500. This disables the "block directory."
 7. Use `WUTIDIRBUILD` to move data from the packed file into the multiple-file system. Start at block 25. End at the highest block from step 2.
 8. When complete, run `8-13` and compare number of records with number of records reported in step 2.
 
