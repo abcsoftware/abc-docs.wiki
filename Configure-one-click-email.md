@@ -3,7 +3,7 @@ Version 15 includes the one-click email feature. A link on the Invoices screen l
 ### Overview
 
 1. Import `EmailFaxPDF Setup.742`. This contains the file structures and default records for the email setup.
-2. On the 0 screen, use `Alt+T` to select the `EmailDriver` file. Find the driver you want to use, and use `Alt+S` to select it. You can select a system default with `Enter`, or user-specific driver with 2-digit user number.
+2. On the 0 screen, use `Alt+T` to select the `EmailDriver` file. Find the driver you want to use, and use `Alt+S` to select it. You can select a system default with `Enter`, or user-specific driver with two-digit user number.
 3. Current drivers include blat and mailsend. Mailsend includes TLS capability. If any of your computers is Windows 10 you will need to use mailsend. The GitHub page for mailsend is http://github.com/muquit/mailsend.
 4. On the 0 screen, use `Alt+T` to select the `EmailFaxPDF` file. Enter the parameters, and use `Alt+S` to select. You can select a system default, or user-specific parameters.
 5. With mailsend, you can add a `-bc` switch in front of the `To Email Address` switch in the email driver so you receive a copy of outgoing emails.
@@ -12,8 +12,8 @@ Version 15 includes the one-click email feature. A link on the Invoices screen l
 ### Specifics for various email providers
 
 * **Gmail:** Use the MAILSEND driver for TLS. SMTP server is "smtp.gmail.com", port 587. Login name is the full name@gmail.com address. SMTP password is the Google password for the account. Login to your Google account settings. Under `Sign in and Security Options` choose `Connected Apps & Sites`. There will be an option to allow less secure apps. Turn this option on so gmail allows TLS SMTP sending. Limited to 2,000 messages per day.
-* **Office 365:** Use the MAILSEND2 driver for TLS and the `-ehlo` switch. You may need to use a longer connect timeout option with `-ct 15` or `-ct 30` in front of the `SMTP Server` switch in the email driver. SMTP server is "smtp.office365.com", port 587. Credentials are the Office 365 account login. Limited to 30 messages per minute, and 10,000 recipients per day.
-* **Exchange:** Target system was SBS 2011 on a local server, port 25, no authentication. We removed the `-auth` and `-starttls` switches. Use the `-ehlo` switch, seems like a requirement for Microsoft systems. Experienced 30 to 40 seconds response time, so we used `-ct 90` and `-read-timeout 90`. SMTP Server switch: `-ehlo -ct 90 -read-timeout 90 -smtp`.
+* **Office 365:** Use the MAILSEND2 driver for TLS and the `-ehlo` switch. You may need to use a longer connect timeout option with `-ct 15` or `-ct 30` in front of the `SMTP Server` switch in the email driver. SMTP server is "smtp.office365.com," port 587. Credentials are the Office 365 account login. Limited to 30 messages per minute, and 10,000 recipients per day.
+* **Exchange:** Target system was SBS 2011 on a local server, port 25, no authentication. We removed the `-auth` and `-starttls` switches. Use the `-ehlo` switch; this seems like a requirement for Microsoft systems. Experienced 30 to 40 seconds response time, so we used `-ct 90` and `-read-timeout 90`. SMTP Server switch: `-ehlo -ct 90 -read-timeout 90 -smtp`.
 * **Comcast:** Didn't work reliably.
 * **Fatcow:** Works.
 * **Mandrill:** Works with mailsend.
