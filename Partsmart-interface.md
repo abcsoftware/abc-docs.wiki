@@ -4,7 +4,7 @@ The Partsmart seamless interface allows Partsmart and ABC to share information. 
 2. On each client workstation, create a folder called `C:\abcfiles`. Save the `partsmart.bat` file to the new folder.
 3. In Partsmart, click `Utilities > Partsmart Options`. In the Business System field enter: `C:\abcfiles\partsmart.bat`.
 4. When using Partsmart to access part info, make sure the ABC Client is on the Inventory screen.
-5. To add parts to a work order, first go to a work order in ABC. Then double-click the parts in Partsmart.
+5. To add parts to a work order, first go to a work order in ABC and then double-click the parts in Partsmart.
 
 ### Downloads
 
