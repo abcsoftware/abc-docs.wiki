@@ -22,7 +22,7 @@ _These instructions are for ABC version 13 and later._
 16. Go to "Import/Export Data," and then point to "Keyed import," and click on "More," and then choose the map and click on "Import."
 17. Verify that "ABC" is checked under "Keyed import 1."
 18. Under the `Tools > System preferences > Shipping` tab, verify that "Always update address book" is unchecked.
-19. Under the `Tools > System preferences > Miscellaneous` tab, uncheck "Show help at startup".
+19. Under the `Tools > System preferences > Miscellaneous` tab, uncheck "Show help at startup."
 20. On the main shipment screen, uncheck "Update address book."
 
 ### Exports
@@ -49,18 +49,18 @@ _These instructions are for ABC version 13 and later._
 1. Configure ODBC (these notes are for Windows XP).
 2. Click `Control Panel > Administrative Tools > Data Sources (ODBC)`.
 3. Select `ABC2UPS`, click "Configure," click "Select directory." Navigate to "My Documents" and select "My ABC Files," and then click "OK," "OK."
-4. Select `UPS2ABC` click "Configure", click "Select direcotry", navigate to "My Documents" and select "My ABC Files", then click "OK", "OK".
+4. Select `UPS2ABC` click "Configure," click "Select directory,"; navigate to "My Documents" and select "My ABC Files," and then click "OK," "OK."
 5. From ABC, do an `Alt+U` to create `My Documents/My ABC Files/UPS.csv`.
 6. Update UPS Worldship import.
 7. Click `Import/Export data > Keyed Import > More > Create/Edit Map`.
-8. Select `ABC2UPS`, click "Edit".
+8. Select `ABC2UPS`, click "Edit."
 9. Connect "Email" on the left to "Ship To/Email Address" on the right.
 10. Connect "PO" on the left to "Package/Reference 2" on the right.
-11. Click "OK", "OK", then close the window.
+11. Click "OK," "OK," and then close the window.
 12. Update UPS Worldship export.
 13. Click `Import/Export data > Automatic export after processing shipment > More > Create/edit map`.
-14. Select `UPS2ABC`, click "Edit".
-15. Click "Define CSV file name", navigate to `My Documents/My ABC Files`, select `UPStoABC.csv`, then click "Save".
-16. Click "OK", "OK", then close the window.
+14. Select `UPS2ABC`, click "Edit."
+15. Click "Define CSV file name," navigate to `My Documents/My ABC Files`, select `UPStoABC.csv`, then click "Save."
+16. Click "OK," "OK," and then close the window.
 
 _**NOTE:** May need to restart UPS Worldship._
