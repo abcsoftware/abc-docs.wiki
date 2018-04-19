@@ -9,6 +9,6 @@
 
 ### Installing the client
 
-1. Download from http://www.abcsoftware.us/home/downloads.
+1. Download from https://www.abcsoftware.us/Downloads.
 2. Enter the static IP or DNS name, user number, and encryption password.
 3. Click `Settings > Save Settings` after it is connected.
