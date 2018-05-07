@@ -30,6 +30,7 @@ You can test communication to the device by entering `http://<ip address>:8080/v
 #### On the Server:
 1. On Windows 7 or Server 2008 R2 [enable TLS 1.2](http://911software.com/credit_card_processing_software/index.php?title=TLS_1.2_SHA-2_Compliance). Here is an easy [fix from Microsoft](https://support.microsoft.com/en-us/help/3140245/update-to-enable-tls-1-1-and-tls-1-2-as-a-default-secure-protocols-in) to auto enable newer versions of TLS in Windows 7.
 2. Install the latest [ABC Server dlls for you version](https://www.abcsoftware.us/Tools/DLLs/Version15)
+3. Version 14 FMTs that are built from source older than revision [9738](https://pl3.projectlocker.com/ABCSoftware/Cram/trac/changeset/9738) (March 26, 2018) must have `branches\Version14\'007.60.crm` compiled into them.
 
 #### On the Clients:
 * Windows 8 and newer are already good to go.
