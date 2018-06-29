@@ -8,3 +8,6 @@
 8. Enable soft spot scanning.
 9. Settings | Scanner Settings | Formatting. Label prefix |. Label suffix [CR][LF]. Send code ID, DLM identifier before.
 10. Settings | Scanner Settings | Enable keyboard wedge. Uncheck only on focus. Input mode Key Pressure.
+11. In the 0 (zero) screen in ABC, select the DLM barcode type for the user number allocated for the device.
+12. In Settings in Client5 on the device, select Pipe for the Barcode Prefix.
+
