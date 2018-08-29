@@ -10,4 +10,7 @@
 * Host addresses:
 * 034.213.177.219 (testlink.c9pg.com)
 * 072.013.008.001 (link.c9pg.com) (different SSL certificate required)
+* Both use port 12000
 * The device must be registered with the gateway account's GMID. Register is not yet supported in ABC, we use Postman to register new devices.
+* Use the Retail Base Application Testing Tool to write the certificate file SERVER.PGZ to the device.
+* Connect by entering your workstation's ip address into the device host address and run the Tool in server mode.
