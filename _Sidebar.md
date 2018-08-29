@@ -4,6 +4,7 @@
     - [Creditline](./creditline)
     - [Merchantware Paylink (obsolete)](./merchantware-paylink)
     - [Cayan and Genius](./cayan-and-genius)
+    - [Cloud9 Ingenico ipp320](./Cloud9-Ingenico-IPP320-Setup)
 * [Error codes](./error-codes)
 * [How to upgrade to v14](./how-to-upgrade-to-v14)
 * [POS devices](./pos-devices)
