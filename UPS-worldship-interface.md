@@ -41,8 +41,9 @@ _These instructions are for ABC version 13 and later._
 12. Click "9 reference 2," and then click "Add."
 13. Click "Define CSV file name."
 14. Browse to `C:\MyDocuments\My ABC Files\UPStoABC.csv`, and then click "Save."
-15. Click OK, and then click OK again.
-16. In the "Select map from list for export" window, choose `UPStoABC`, and then click "Exp."
+15. Make sure append to existing file is chosen, not overwrite existing file.
+16. Click OK, and then click OK again.
+17. In the "Select map from list for export" window, choose `UPStoABC`, and then click "Exp."
 
 ### Notes on upgrading from a prior version
 
