@@ -15,6 +15,6 @@ You can execute the script via command line.
 How to restore.
 1. If the database name already exists on the server, drop it, or rename it in pgadmin.
 2. Open a command prompt in the Postgres/x.x/bin folder. It may be in your Program Files.
-3. Use command line: psql -h <server name> -p <port> -U <username> -f <filename>
-For example: psql -h localhost -p 5432 -U posgres -f \abcfile\noltbackup.sql
+3. Use command line: > psql -h <server name> -p <port> -U <username> -f <filename>
+For example: > psql -h localhost -p 5432 -U posgres -f \abcfile\noltbackup.sql
 4. Enter the password if prompted.
