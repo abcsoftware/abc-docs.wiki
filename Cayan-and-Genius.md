@@ -19,6 +19,7 @@ Each Genius device is mapped to one ABC user number.
 
 * Set up hosted page
 * Get IP address for Genius device per instructions with device. A typical sequence is to type `000` on the Genius splash page, password `9416557`, `Enter`.
+* Using a static ip address is highly recommended!
 * Select a Cayan Genius Device record for the user number.
 * Change the IP address in the "Device URL" field.
 
