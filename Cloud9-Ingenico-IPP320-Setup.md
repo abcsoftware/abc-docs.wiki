@@ -11,3 +11,4 @@
 * Use the Retail Base Application Testing Tool to write the certificate file SERVER.PGZ to the device.
 * Connect by entering your workstation's ip address into the device host address, turn off SSL. Run the Tool in server mode on port 12000.
 * Setup new businesses in portal.c9pg.com. The structure must include store, profit center, and merchant account.
+* Using the PDC allows store and forward when a connection is not available. Install Ingenico USB drivers. This should install an Ingenico device as both a com port and a USB device in device manager. Install the Cloud9 PDC application. Configure the com port, and test the device connection. Set Cloud9 Integration connection address as: https://user12:5554/PDC. Set Ignore SSL to Y. The ABC server accesses the PDC on the workstation instead of accessing the gateway directly.
