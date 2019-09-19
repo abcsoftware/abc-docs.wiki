@@ -6,6 +6,7 @@
     - [Cayan and Genius](./cayan-and-genius)
     - [Cloud9 Ingenico ipp320](./Cloud9-Ingenico-IPP320-Setup)
 * [Error codes](./error-codes)
+* [How to upgrade to v16 SQL](./How-to-upgrade-to-v16-SQL)
 * [How to upgrade to v14](./how-to-upgrade-to-v14)
 * [POS devices](./pos-devices)
     - [Bar code readers](./bar-code-readers)
