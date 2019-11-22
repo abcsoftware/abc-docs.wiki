@@ -18,6 +18,8 @@ There are three server processes required for version 16 and they should be inst
 3. Start the customer's server using:
     - The latest version 15 FMT (at least 15.17).  If a customer has **custom file structures**, you must upgrade their custom to at least version 15.17 to make sure there are no conflicts that can't be resolved.
     - The latest version 16 DLLs (at least 16.2.0.5).
+4. Run `GoTo40` on the `*` screen to bring the data up to version 15.
+5. Convert any old passwords to the Username/Password combination used in version 15.
 ### Import Data into Server.Core
 1. Open a browser to http://localhost:5016 and register a new user on the Server.Core.  The first user is automatically granted Administrator privileges.
 2. Using Client4, Run 7-10 using default options and choose B)rowser output (other output methods DO NOT WORK).
