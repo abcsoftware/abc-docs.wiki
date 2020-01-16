@@ -5,7 +5,7 @@ Contact dealer to install the UPS addon module.
 _These instructions are for ABC version 13 and later._
 
 1. Run ABC Client; on B,C,E,J,N,R, or V screen hit `Alt+U` to create `C:\MyDocuments\My ABC Files\UPS.csv`
-2. Start UPS Worldship, click "Import/Export Data," and then click "Connection assistant."
+2. Start UPS Worldship, click "Import-Export," click "Tools," and then click "Connection assistant."
 3. Choose "Create a new map for import," and then click "Next."
 4. Choose type of import data as "Shipment," and then click "Next."
 5. Click "By File," and then "Browse," and then choose files of type text files (*.txt, *.csv). Browse until you find `MyDocuments\My ABC Files\UPS.csv`, and then click "Open."
@@ -19,31 +19,31 @@ _These instructions are for ABC version 13 and later._
 13. Next set right-hand column to "PACKAGE" and connect "Reference" in the left column with "Reference 1" in the right column.
 14. Next connect "PO" in the left column with "Reference 2" in the right column.
 15. Click "OK," and answer "No" to the "Batch import now."
-16. Go to "Import/Export Data," and then point to "Keyed import," and click on "More," and then choose the map and click on "Import."
+16. Go to "Import-Export," and then point to "Keyed import," and click on "More," and then choose the map and click on "Import."
 17. Verify that "ABC" is checked under "Keyed import 1."
 18. Under the `Tools > System preferences > Shipping` tab, verify that "Always update address book" is unchecked.
-19. Under the `Tools > System preferences > Miscellaneous` tab, uncheck "Show help at startup."
+19. Under the `Tools > System preferences > System Settings` tab, uncheck "Show help at startup."
 20. On the main shipment screen, uncheck "Update address book."
 
 ### Exports
 
-1. Choose "Import/Export data," and then "Automatic Export After Processing Shipment," and then "More."
+1. Choose "Import-Export," and then "Automatic Export After Processing Shipment," and then "More."
 2. Click "Create/Edit map."
 3. Check "Export CSV."
 4. In the dropdown, choose "Shipment."
 5. Type "UPStoABC" in the name, and then click "Create."
 6. In the shipment pane, choose the "Package" tab.
-7. Click 8 reference 1 and then click "Add."
+7. Click "20 Reference 1" and then click "Add."
 8. In the shipment pane, choose the "Shipment Information" tab.
-9. Click "148 Total Sihpment and Handling Reference Charges," and then click "Add."
+9. Click "231 Total Shipment and Handling Reference Charges," and then click "Add."
 10. In the shipment pane, choose the "Package" tab.
-11. Click "6 Tracking Number," and then click "Add."
-12. Click "9 reference 2," and then click "Add."
+11. Click "17 Tracking Number," and then click "Add."
+12. Click "21 Reference 2," and then click "Add."
 13. Click "Define CSV file name."
 14. Browse to `C:\MyDocuments\My ABC Files\UPStoABC.csv`, and then click "Save."
 15. Make sure append to existing file is chosen, not overwrite existing file.
-16. Click OK, and then click OK again.
-17. In the "Select map from list for export" window, choose `UPStoABC`, and then click "Exp."
+16. Click OK, and then click Close.
+17. In the "Select map from list for export" window, choose `UPStoABC`, and then click "Export."
 
 ### Notes on upgrading from a prior version
 
