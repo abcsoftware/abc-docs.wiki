@@ -4,11 +4,11 @@ Contact dealer to install the UPS addon module.
 
 _These instructions are for ABC version 13 and later._
 
-1. Run ABC Client; on B,C,E,J,N,R, or V screen hit `Alt+U` to create `C:\MyDocuments\My ABC Files\UPS.csv`
+1. Run ABC Client; on B,C,E,J,N,R, or V screen hit `Alt+U` to create `C:\Documents\My ABC Files\UPS.csv`
 2. Start UPS Worldship, click "Import-Export," click "Tools," and then click "Connection assistant."
 3. Choose "Create a new map for import," and then click "Next."
 4. Choose type of import data as "Shipment," and then click "Next."
-5. Click "By File," and then "Browse," and then choose files of type text files (*.txt, *.csv). Browse until you find `MyDocuments\My ABC Files\UPS.csv`, and then click "Open."
+5. Click "By File," and then "Browse," and then choose files of type text files (*.txt, *.csv). Browse until you find `Documents\My ABC Files\UPS.csv`, and then click "Open."
 6. On lower part of screen choose "Microsoft text driver for txt/csv."
 7. Type "ABC" for the DSN. Click "Next."
 8. Select "New map," set name to "ABC," and click "Next" and then "Finish."
@@ -40,7 +40,7 @@ _These instructions are for ABC version 13 and later._
 11. Click "17 Tracking Number," and then click "Add."
 12. Click "21 Reference 2," and then click "Add."
 13. Click "Define CSV file name."
-14. Browse to `C:\MyDocuments\My ABC Files\UPStoABC.csv`, and then click "Save."
+14. Browse to `C:\Documents\My ABC Files\UPStoABC.csv`, and then click "Save."
 15. Make sure append to existing file is chosen, not overwrite existing file.
 16. Click OK, and then click Close.
 17. In the "Select map from list for export" window, choose `UPStoABC`, and then click "Export."
