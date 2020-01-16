@@ -17,3 +17,11 @@ Version 15 includes the one-click email feature. A link on the Invoices screen l
 * **Comcast:** Didn't work reliably.
 * **Fatcow:** Works.
 * **Mandrill:** Works with mailsend.
+
+### Two-factor authentication
+
+We do not recommend disabling two-factor authentication (2FA).
+
+On Office365 accounts, you can [generate an app password](https://support.office.com/en-us/article/create-an-app-password-for-office-365-3e7c860f-bda4-4441-a618-b53953ee1183) to use with ABC. On some plans, you can whitelist IP addresses to bypass 2FA.
+
+Gmail has a [similar option.](https://support.google.com/accounts/answer/185833?hl=en)
