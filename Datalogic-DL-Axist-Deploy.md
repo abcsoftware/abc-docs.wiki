@@ -13,3 +13,7 @@
 10. In the 0 (zero) screen in ABC, select the DLM barcode type for the user number allocated for the device.
 11. In Settings in Client5 on the device, select Pipe for the Barcode Prefix.
 
+Troubleshooting, if Client5 doesn't load or login:
+1. Uninstall and reinstall Chrome.
+2. Clear the cache for Chrome.
+
