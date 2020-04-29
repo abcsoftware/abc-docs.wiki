@@ -19,15 +19,15 @@ _These instructions are for ABC version 13 and later._
 13. Next set right-hand column to "PACKAGE" and connect "Reference" in the left column with "Reference 1" in the right column.
 14. Next connect "PO" in the left column with "Reference 2" in the right column.
 15. Click "OK," and answer "No" to the "Batch import now."
-16. Go to "Import-Export," and then point to "Keyed import," and click on "More," and then choose the map and click on "Import."
-17. Verify that "ABC" is checked under "Keyed import 1."
+16. Go to "Import-Export," click "Keyed import," and click on "More," and then choose the ABC map and click on "Import." Click Close.
+17. Verify that "ABC" is listed under "Keyed import 1."
 18. Under the `Tools > System preferences > Shipping` tab, verify that "Always update address book" is unchecked.
-19. Under the `Tools > System preferences > System Settings` tab, uncheck "Show help at startup."
-20. On the main shipment screen, uncheck "Update address book."
+19. Under the `Tools > System preferences > System Settings` tab, uncheck "Show Help Topic at Startup."
+20. On the main shipment screen, uncheck "Update Address Book."
 
 ### Exports
 
-1. Choose "Import-Export," and then "Automatic Export After Processing Shipment," and then "More."
+1. Choose "Import-Export," then "Automatic Export," then "Export After Shipment Processing," and then "More."
 2. Click "Create/Edit map."
 3. Check "Export CSV."
 4. In the dropdown, choose "Shipment."
