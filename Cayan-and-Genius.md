@@ -6,16 +6,16 @@ Introduced in version 15.
 
 3. Selecting records is done on the 0 screen. Use `Alt+T` set the file name. Use `F8` to find a record. Use `Alt+S` to select a record.
 
-### Setting up the hosted page
+### 4. Setting up the hosted page
 
 * Import cardprocessing.742.
 * Select a credit card processing setup record. Enter `T` for `Transport`, `Y` for `Card Processing Active` and `Y` for `Credit Cards Accepted`.
 * Import cayanintegration.742.
 * Select a Cayan integration record for global or per user. Enter Registered Name, Site Id and Key. Remaining fields should be filled in by default record.
 
-### Setting up Genius devices
+### 5. Setting up Genius devices
 
-4. Each Genius device is mapped to one ABC user number.
+Each Genius device is mapped to one ABC user number.
 
 * Set up hosted page
 * Get IP address for Genius device per instructions with device. A typical sequence is to type `000` on the Genius splash page, password `9416557`, `Enter`.
@@ -23,7 +23,7 @@ Introduced in version 15.
 * Select a Cayan Genius Device record for the user number.
 * Change the IP address in the "Device URL" field.
 
-5. For an off-site server, forward port 8080 to the Genius device. Allow connection only from the off-site server's IP address.
+6. For an off-site server, forward port 8080 to the Genius device on the local router. Allow connection only from the off-site server's IP address.
 
 Troubleshooting:
 
