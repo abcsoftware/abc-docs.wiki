@@ -1,10 +1,10 @@
 Introduced in version 15.
 
-Make sure the `server.config` file has the `system.serviceModel` section outside the `appSettings` section and inside the `configuration` section. Restart ABC Server when changing `server.config`.
+1. Make sure the `server.config` file has the `system.serviceModel` section outside the `appSettings` section and inside the `configuration` section. Restart ABC Server when changing `server.config`. If you get a message `endpoint could not be found` you haven't completed this step correctly.
 
-Make sure the server has [.NET 4.5.2](https://www.microsoft.com/en-us/download/details.aspx?id=42642).
+2. Make sure the server has [.NET 4.5.2](https://www.microsoft.com/en-us/download/details.aspx?id=42642).
 
-Selecting records is done on the 0 screen. Use `Alt+T` set the file name. Use `F8` to find a record. Use `Alt+S` to select a record.
+3. Selecting records is done on the 0 screen. Use `Alt+T` set the file name. Use `F8` to find a record. Use `Alt+S` to select a record.
 
 ### Setting up the hosted page
 
@@ -15,7 +15,7 @@ Selecting records is done on the 0 screen. Use `Alt+T` set the file name. Use `F
 
 ### Setting up Genius devices
 
-Each Genius device is mapped to one ABC user number.
+4. Each Genius device is mapped to one ABC user number.
 
 * Set up hosted page
 * Get IP address for Genius device per instructions with device. A typical sequence is to type `000` on the Genius splash page, password `9416557`, `Enter`.
@@ -23,9 +23,15 @@ Each Genius device is mapped to one ABC user number.
 * Select a Cayan Genius Device record for the user number.
 * Change the IP address in the "Device URL" field.
 
-For an off-site server, forward port 8080 to the Genius device. Allow connection only from the off-site server's IP address.
+5. For an off-site server, forward port 8080 to the Genius device. Allow connection only from the off-site server's IP address.
 
-You can test communication to the device by entering `http://<ip address>:8080/v1/pos?Action=GetSignature&RequestID=1&Title=Test&Format=JSON` into a browser on the server. It should request a signature and return data when you sign and press `Accept`.
+Troubleshooting:
+
+You can test communication between PC and the device by entering `http://<ip address>:8080/v1/pos?Action=GetSignature&RequestID=1&Title=Test&Format=JSON` into a browser on the server. It should request a signature and return data when you sign and press `Accept`.
+
+Enter the menu on the Genius, then Network | Test to check connectivity between Genius and the gateway.
+
+If you get a message `endpoint could not be found` the server.config doesn't have correct info for the `system.serviceModel`
 
 ### March 1, 2018 update, enabling TLS 1.2
 #### On the Server:
