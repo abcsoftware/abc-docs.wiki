@@ -13,7 +13,7 @@
 * Setup new businesses in portal.c9pg.com. The structure must include store, profit center, and merchant account.
 * Using the PDC allows store and forward when a connection is not available. Install Ingenico USB drivers. This should install an Ingenico device as both a com port and a USB device in device manager. Install the Cloud9 PDC application. Configure the com port, and test the device connection. Set Cloud9 Integration connection address as: https://user12:5554/PDC. Set Ignore SSL to Y. The ABC server accesses the PDC on the workstation instead of accessing the gateway directly.
 
-Use a POST in Postman to register a device serial number to a GMID:\
+Use a POST in Postman to register a device serial number to a GMID, body raw JSON:\
 {\
 &emsp;"GMID": "2001007547",\
 &emsp;"GMPW": "Test123",\
