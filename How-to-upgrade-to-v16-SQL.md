@@ -32,3 +32,6 @@ There are three server processes required for version 16 and they should be inst
 9. Click `Import`. The page should reload with a success message.
 
 Delete the contents of C:\ABC Software\Database Export and repeat steps 2 through 9 for each additional company. 
+
+### Troubleshooting
+If server core does not auto start when Windows starts, follow the instructions on [this stackoverflow.com post](https://stackoverflow.com/a/37886881/934912)
