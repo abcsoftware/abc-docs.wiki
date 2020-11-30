@@ -17,6 +17,7 @@ Version 15 includes the one-click email feature. A link on the Invoices screen l
 * **Comcast:** Didn't work reliably.
 * **Fatcow:** Works.
 * **Mandrill:** Works with mailsend.
+* **inmotionhosting.com:** Use `-ssl` instead of `-starttls`. Port 465. Used by aplusofficesupply.com.
 
 ### Two-factor authentication
 
