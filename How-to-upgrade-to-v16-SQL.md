@@ -1,8 +1,7 @@
 # Installing Version 16
 ### Prerequisites
 There are three server processes required for version 16 and they should be installed in this order.
-  - **[ABCPostgreSQL11.2](https://www.abcsoftware.us/downloads/abc_pgsql/ABCPostgreSQL11.2_Setup.exe)** - A custom install of PostgreSQL that will not interfere with other PostgreSQL installations. You may also use a standard PostgreSQL installation but that will require manual changes to the configuration files of the following servers.
-  - **[ABCSoftware.Server.Core](https://www.abcsoftware.us/tools/installers/servers/version16)** - The server which provides:
+  - **[ABCSoftware.Server.Core](https://www.abcsoftware.us/tools/installers/servers/version16)** - Also installs Postgres. The server which provides:
     - Connections to the PostgreSQL database cluster for the Legacy Server.
     - Bi-directional communication between Client5 and the Legacy Server.
     - New reports in the interactive report viewer.
