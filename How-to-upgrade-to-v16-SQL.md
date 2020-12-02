@@ -6,7 +6,7 @@ There are three server processes required for version 16 and they should be inst
     - Bi-directional communication between Client5 and the Legacy Server.
     - New reports in the interactive report viewer.
     - UI for managing the replacement for Master Directories in the legacy data files.
-  - **Legacy ABC Server** - This process will load the ABC Server DLLs and the FMT.  Client4 connects to this server.
+  - **[Legacy ABC Server](https://www.abcsoftware.us/tools/installers/servers/version15)** - This process will load the ABC Server DLLs and the FMT.  Client4 connects to this server.
 ***
 **WARNING** - DO NOT start the Legacy ABC Server service until ___after___ all CRAM data has been exported from the old server and imported into the new Server.Core.
 ***
