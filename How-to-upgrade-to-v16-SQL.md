@@ -1,6 +1,6 @@
 # Installing Version 16
 ### Prerequisites
-There are three server processes required for version 16 and they should be installed in this order.
+There are three server processes required for version 16: ABC Server Core, Postgresql, and legacy ABC Server. They should be installed in this order.
   - **[ABCSoftware.Server.Core](https://www.abcsoftware.us/tools/installers/servers/version16)** - Also installs Postgres server. The server which provides:
     - Connections to the PostgreSQL database cluster for the Legacy Server.
     - Bi-directional communication between Client5 and the Legacy Server.
