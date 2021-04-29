@@ -11,13 +11,14 @@ This server provides:
 
 # Moving the Data to Server.Core
 ### Prepare for Export
-1. Stop the Legacy ABC Server (or service) if running.
-2. Make a backup copy of the current server folder.
-3. Start the Legacy Server using:
+1. Make sure ALL posting reports have been run.
+2. Stop the Legacy ABC Server (or service) if running.
+3. Make a backup copy of the current server folder.
+4. Start the Legacy Server using:
     - The latest version 15 FMT (at least 15.22).  If a customer has **custom file structures**, you must upgrade their custom to at least version 15.22 to make sure there are no conflicts that can't be resolved.
     - The latest version 16 DLLs (at least 16.7.6.0).
-4. If upgrading from a version prior to 15, follow the recommended procedures to upgrade the data to version 15
-5. Run 7-10 accepting all default options and choose B)rowser output (other output methods DO NOT WORK). Repeat this step for each company in the Legacy Server
+5. If upgrading from a version prior to 15, follow the recommended procedures to upgrade the data to version 15
+6. Run 7-10 accepting all default options and choose B)rowser output (other output methods DO NOT WORK). Repeat this step for each company in the Legacy Server
 
 ### Import Data into Server.Core
 1. Open a browser to http://localhost:5016 and register a new user.  The first user is automatically granted System Administrator privileges.
@@ -30,6 +31,7 @@ The rest of the import process is changing...
 ~~7. You will now be on the `Migrations` page and the database will have been upgraded to the latest version.  `Revert` the database back to the initial Version 15.17.~~
 ~~8. Review and resolve all `Export Errors` (if any are listed)~~
 ~~9. Click `Import`. The page should reload with a success message.~~
+10. Run General Ledger Posting and Balance Verification Report before any new transactions are entered.
 
 ### Troubleshooting
 If server core does not auto start when Windows starts, or you cannot start the service manually, run the following command in the installation directory. `ABCSoftware.Server.Core.exe --Environment=Development --Console`  This will attempt to start Server.Core in development mode and will output detailed log/error messages. You can shut it down by pressing `Ctrl+C`
