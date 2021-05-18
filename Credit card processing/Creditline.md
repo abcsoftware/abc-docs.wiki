@@ -1,7 +1,6 @@
 ### Installation
 
-[Install the Creditline server](http://www.911software.com/License.htm) and use the Creditline option on the ABC Client installer. To configure the user interface, use the ABC version of [`CLCUI.ini`](./creditline#downloads). Save it to `\911\BIN\` after installing Creditline server.
-[Newer installer](https://c9pg.com/files/?dir=creditline/SETUP/LATEST)
+[Install the Creditline server](https://c9pg.com/files/?dir=creditline/SETUP/LATEST) and use the Creditline option on the ABC Client installer. To configure the user interface, use the ABC version of [`CLCUI.ini`](./creditline#downloads). Save it to `\911\BIN\` after installing Creditline server.
 
 ### Test system
 
