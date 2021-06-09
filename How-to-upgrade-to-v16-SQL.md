@@ -36,4 +36,4 @@ The rest of the import process is changing...
 ### Troubleshooting
 If server core does not auto start when Windows starts, or you cannot start the service manually, run the following command in the installation directory. `ABCSoftware.Server.Core.exe --Environment=Development --Console`  This will attempt to start Server.Core in development mode and will output detailed log/error messages. You can shut it down by pressing `Ctrl+C`
 
-Legacy servers can be configured in the Server Core Settings. The server.config for each legacy server must point to the server core address and port.
+Legacy servers can be managed in the Server Core Settings. The server.config in each legacy server must have a "webServerUri" key pointing to the server core address and port. If the legacy server has an error obtaining a token check this setting. This address is also used to dispatch reports from Client4, so localhost:5016 will probably not work.
