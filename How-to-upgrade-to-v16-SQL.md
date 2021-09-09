@@ -1,13 +1,17 @@
 # Installing Version 16
-Install [ABCSoftware.Server.Core](https://www.abcsoftware.us/tools/installers/servers/version16) - which (optionally) includes ABC PostgreSQL. 
 
-This server provides:
+Server Core 16 provides:
   - Management of one or more Legacy Server instances.
   - Connections to the PostgreSQL database cluster for the Legacy Server.
   - Bi-directional communication between Client5 and the Legacy Server.
   - New reports in the interactive report viewer.
   - UI for managing the replacement for the Master Directories which were in the legacy data files.
   - Hosting for input web applications such as the new bank statement reconciliation app and Client5.
+
+### Procedures
+1. Install [ABCSoftware.Server.Core](https://www.abcsoftware.us/tools/installers/servers/version16) - which (optionally) includes ABC PostgreSQL. For security, the master password for Server Core / PostgrSQL should be unique for the customer's system.
+2. (Optional) Install pgAdmin.
+3. Open a browser to http://localhost:5016 and register a new user. The first user is automatically granted System Administrator privileges. The user name should be one that the customer is not already using in their ABC database, or it will get overwritten. So avoid generic names like "admin".
 
 # Moving the Data to Server.Core
 ### Prepare for Export
