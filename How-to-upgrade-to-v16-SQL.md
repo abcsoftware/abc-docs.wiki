@@ -9,7 +9,7 @@ Server Core 16 provides:
   - Hosting for input web applications such as the new bank statement reconciliation app and Client5.
 
 ### Procedures
-1. Install [ABCSoftware.Server.Core](https://www.abcsoftware.us/tools/installers/servers/version16) - which (optionally) includes ABC PostgreSQL. For security, the master password for Server Core / PostgrSQL should be unique for the customer's system.
+1. Install [ABCSoftware.Server.Core](https://www.abcsoftware.us/tools/installers/servers/version16) - which (optionally) includes ABC PostgreSQL. For security, the master password for Server Core / PostgreSQL should be unique for the customer's system.
 2. (Optional) Install pgAdmin.
 3. Open a browser to http://localhost:5016 and register a new user. The first user is automatically granted System Administrator privileges. The user name should be one that the customer is not already using in their ABC database, or it will get overwritten. So avoid generic names like "admin".
 
