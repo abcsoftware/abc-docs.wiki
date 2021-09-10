@@ -12,6 +12,9 @@ Server Core 16 provides:
 1. Install [ABCSoftware.Server.Core](https://www.abcsoftware.us/tools/installers/servers/version16) - which (optionally) includes ABC PostgreSQL. For security, the master password for Server Core / PostgreSQL should be unique for the customer's system.
 2. (Optional) Install pgAdmin.
 3. Open a browser to http://localhost:5016 and register a new user. The first user is automatically granted System Administrator privileges. The user name should be one that the customer is not already using in their ABC database, or it will get overwritten. So avoid generic names like "admin".
+4. Make a backup copy of the current Server folder.
+5. If uninstalling ABC Server v15 (recommended), make a working copy of the Server folder. Make sure you can still run the v15 legacy server from the renamed folder (if using the authorization shortcut for this, make sure it is set to run in the renamed folder). Uninstall ABC Server 15. Delete the original Server folder.
+6. Create a new Server folder from the LegacyServer folder (found in the ABC Server Core 16 folder). Copy in the customer's netw.exp and custom FMT file.
 
 # Moving the Data to Server.Core
 ### Prepare for Export
@@ -20,22 +23,28 @@ Server Core 16 provides:
 3. Make a backup copy of the current server folder.
 4. Start the Legacy Server using:
     - The latest version 15 FMT (at least 15.22).  If a customer has **custom file structures**, you must upgrade their custom to at least version 15.22 to make sure there are no conflicts that can't be resolved.
+    - The latest Version15\710.crm compiled into your FMT.
     - The latest version 16 DLLs (at least 16.7.6.0).
 5. If upgrading from a version prior to 15, follow the recommended procedures to upgrade the data to version 15
-6. Run 7-10 accepting all default options and choose B)rowser output (other output methods DO NOT WORK). Repeat this step for each company in the Legacy Server
+6. Run 7-10 accepting all default options and choose B)rowser output (other output methods DO NOT WORK). Save a copy of the output for later reference. Repeat this step for each company in the Legacy Server.
 
 ### Import Data into Server.Core
-1. Open a browser to http://localhost:5016 and register a new user.  The first user is automatically granted System Administrator privileges.
-3. Click `Settings` in the top right corner of the Server.Core App in your browser.
+1. Start Server Core in your browser. Click `Settings` in the top right corner. Click Bulk Import.
+2. For each company, click the functions from left to right: Create Record, Create DB, Import Data, Migrate.
+3. If you need to rerun the process because of errors, in Server Core delete the company and its database, and go back to rerun 7-10.
+4. In Server Core, add Legacy Server. Make sure Legacy Server Number is set the same (typically 1) in the "Legacy Servers" setting, in the setting for each company, and in the new server.config.
+5. In the new server.config, set webServerUri key to point to server core address and port. (You can use localhost:5016 to get the server working, but will probably need to use the server name or IP address to enable clients to access the report server.)
+6. Start the v16 legacy server. In the startup (*) screen, use Ctrl+R gosub82 to import legacy data. If multiple companies, for each company use Alt+C to select the company, and repeat the legacy data import.
+7. If there are custom tables to import into SQL, rerun report 7-10 and select the custom tables when it asks for "File characters". Import into Server Core by using Bulk Import but only the "Import" function; skip the others. When done, in the "Database Export" folder for the company, rename the SQL script files to add ".completed" on the end the unwanted functions in Bulk Import will no longer be highlighted.
+8. For reports, get updates, auto add categories, migrate auth, and get stylesheets. Repeat for each company. Check that report permissions are correct for each user name.
+9. (Remove this step if the problem is resolved.) Manually enter port data ('008). 
+10. (Remove this step if the problem is resolved.) Get the 0 file tables (the records come across but not the file tables): In v15 data Alt+Y into 00common.dat, run 8-42 on file 00, whole record, for all ABC_File! records. In v16 run 7-42 to import.
+11. For Client 5, in the company setup in Server Core, enter the Client 5 URL.
+12. Run General Ledger Posting and Balance Verification Report before any new transactions are entered. Repeat for each company. (NOTE: This seems to erroneously report out-of-balance conditions in the oldest G/L period that was open on the G screen. Run a current balance sheet from v15 and v16 and make sure they match.)
 
-The rest of the import process is changing...
-~~4. Click `Companies`.~~
-~~5. Click `Add Company` and all of the fields should auto populate correctly. If you are not using ABCPostgreSQL11.2, you may need to change some of the fields.~~
-~~6. Review the fields and click `Save`.~~
-~~7. You will now be on the `Migrations` page and the database will have been upgraded to the latest version.  `Revert` the database back to the initial Version 15.17.~~
-~~8. Review and resolve all `Export Errors` (if any are listed)~~
-~~9. Click `Import`. The page should reload with a success message.~~
-10. Run General Ledger Posting and Balance Verification Report before any new transactions are entered.
+### Client updates
+1. For Client4, update to the latest version for v16. Set Browser to Chrome. You can update the clients even before updating the server; it may just show some anomalies on the startup (*) screen.
+2. For Client5, update any shortcuts to go to the new Server Core, which will redirect to the Client 5 URL specified for the company.
 
 ### Troubleshooting
 If server core does not auto start when Windows starts, or you cannot start the service manually, run the following command in the installation directory. `ABCSoftware.Server.Core.exe --Environment=Development --Console`  This will attempt to start Server.Core in development mode and will output detailed log/error messages. You can shut it down by pressing `Ctrl+C`
