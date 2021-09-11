@@ -5,51 +5,62 @@ Server Core 16 provides:
   - Connections to the PostgreSQL database cluster for the Legacy Server.
   - Bi-directional communication between Client5 and the Legacy Server.
   - New reports in the interactive report viewer.
-  - UI for managing the replacement for the Master Directories which were in the legacy data files.
   - Hosting for input web applications such as the new bank statement reconciliation app and Client5.
 
-### Procedures
-1. Install [ABCSoftware.Server.Core](https://www.abcsoftware.us/tools/installers/servers/version16) - which (optionally) includes ABC PostgreSQL. For security, the master password for Server Core / PostgreSQL should be unique for the customer's system.
-2. (Optional) Install pgAdmin.
-3. Open a browser to http://localhost:5016 and register a new user. The first user is automatically granted System Administrator privileges. The user name should be one that the customer is not already using in their ABC database, or it will get overwritten. So avoid generic names like "admin".
-4. Make a backup copy of the current Server folder.
-5. If uninstalling ABC Server v15 (recommended), make a working copy of the Server folder. Make sure you can still run the v15 legacy server from the renamed folder (if using the authorization shortcut for this, make sure it is set to run in the renamed folder). Uninstall ABC Server 15. Delete the original Server folder.
-6. Create a new Server folder from the LegacyServer folder (found in the ABC Server Core 16 folder). Copy in the customer's netw.exp and custom FMT file.
+# Upgrade Preparation
+### Updating Clients
+1. For Client4, update to the latest version for v16. In Advanced Setup Options, set Custom Browser to Chrome. You can update the clients even before updating the server; it may just show some anomalies on the startup (*) screen.
+1. Client5 shortcuts will need to be updated after server core is installed.
+
+### Prepare for Export from v15
+This can be done while waiting on the Server.Core and PostgreSQL installers.
+1. Make sure ALL posting reports have been run.
+1. Delete any user names ending in "|": use Ctrl+R &0=031.0 delete"031"
+1. Make all passwords strong: 6 characters, upper and lower case, digit.
+
+### Installation / Setup Procedures
+1. Install [ABCSoftware.Server.Core](https://www.abcsoftware.us/tools/installers/servers/version16) - which (optionally) includes ABC PostgreSQL. For security, the master password for Server Core / PostgreSQL should be unique to this customer's system.
+1. (Optional) Install pgAdmin.
+1. Open a browser to [http://localhost:5016](http://localhost:5016) and register a new user. The first user is automatically granted System Administrator privileges. The user name should be one that the customer is not already using in their ABC database, or it will get overwritten. So avoid generic names like "admin".
+1. Stop the Legacy ABC Server (or service) if running.
+1. Make a backup copy of the current Server folder.
+1. If uninstalling ABC Server v15 (highly recommended), make a working copy of the Server folder. Make sure you can still run the v15 legacy server from the renamed folder (if using the authorization shortcut for this, make sure it is set to run in the renamed folder). This is the server from which you will export the v15 data for import into v16. Uninstall ABC Server 15. Delete the original Server folder.
+1. Create a new Server folder from the LegacyServer folder (found in the ABC Server Core 16 folder). Copy in the customer's netw.exp and custom FMT file.
+1. In Server Core, add a Legacy Server using the new server folder created in the last step. Specify the custom FMT file name. Make sure Legacy Server Number is set the same (typically 1) in the "Legacy Servers" setting, in the setting for each company, and in the new server.config file.
 
 # Moving the Data to Server.Core
-### Prepare for Export
-1. Make sure ALL posting reports have been run.
-2. Delete any user names ending in "|": use Ctrl+R &0=031.0 delete"031"
-3. Make all passwords strong: 6 characters, upper and lower case, digit.
-4. Stop the Legacy ABC Server (or service) if running.
-5. Make a backup copy of the current server folder.
-6. Start the v15 Legacy Server using:
+### Export from v15
+1. Start the v15 Legacy Server using:
     - The latest version 15 FMT (at least 15.22).  If a customer has **custom file structures**, you must upgrade their custom to at least version 15.22 to make sure there are no conflicts that can't be resolved.
     - The latest Version15\710.crm compiled into your FMT.
     - The latest version 16 DLLs (at least 16.7.6.0).
-7. If upgrading from a version prior to 15, follow the recommended procedures to upgrade the data to version 15
-8. Run 7-10 accepting all default options and choose B)rowser output (other output methods DO NOT WORK). Save a copy of the output for later reference. Repeat this step for each company in the Legacy Server.
+1. If upgrading from a version prior to 15, follow the recommended procedures to upgrade the data to version 15
+1. Run 7-10 accepting all default options and choose B)rowser output (other output methods DO NOT WORK). Save a copy of the output for later reference. Repeat this step for each company in the Legacy Server.
 
 ### Import Data into Server.Core
 1. Start Server Core in your browser. Click `Settings` in the top right corner. Click Bulk Import.
-2. Click the functions from left to right: Create Record, Create DB, Import Data, Migrate. Make sure there are no errors, and all migrations have been applied. Repeat for each company.
-3. If you need to rerun the process because of errors, in Server Core delete the company and its database, and go back to rerun 7-10.
-4. In Server Core, add Legacy Server. Specify the custom FMT file name. Make sure Legacy Server Number is set the same (typically 1) in the "Legacy Servers" setting, in the setting for each company, and in the new server.config file.
-5. In the new server.config, set webServerUri key to point to server core address and port. (You can use localhost:5016 to get the server working, but will need to use the server name or IP address to enable clients to access the report server.)
-6. Start the v16 legacy server. In the startup (*) screen, use Ctrl+R gosub82 to import legacy data. Verify number of records imported matches report 7-10. If multiple companies, for each company use Alt+C to select the company, and repeat the legacy data import.
-7. If there are custom tables to import into SQL, rerun report 7-10 and select the custom tables when it asks for "File characters". Import into Server Core by using Bulk Import but only the "Import" function; skip the others. When done, in the "Database Export" folder for the company, rename the SQL script files to add ".completed" on the end so the unwanted functions in Bulk Import will no longer be highlighted.
-8. For reports, get updates, auto add categories, migrate auth, and get stylesheets. Repeat for each company.
-9. Set roles and reports for all users; can set for all categories, but not global all. The customer's admin user should be different from the one we use.
-10. (Remove this step if the problem is resolved.) Manually enter port data ('008), which did not come across.
-11. (Remove this step if the problem is resolved.) Get the 0 file tables (the records come across but not the file tables): In v15 data Alt+Y into 00common.dat, run 8-42 on file 00, whole record, for all ABC_File! records. In v16 run 7-42 to import.
-12. For Client 5, in the company setup in Server Core, enter the Client 5 URL.
-13. Run General Ledger Posting and Balance Verification Report before any new transactions are entered. Repeat for each company. (NOTE: This seems to erroneously report out-of-balance conditions in the oldest G/L period that was open on the G screen. Run a current balance sheet from v15 and v16 and make sure they match.)
+1. Make sure the legacy server configuration is selected at the top.
+1. Click the functions from left to right: Create Record, Create DB, Import Data, Migrate. Make sure there are no errors, and all migrations have been applied. Repeat for each company.
+1. If you need to rerun the process because of errors, in Server Core delete the company and its database, and go back to rerun 7-10.
+1. In the new server.config, set webServerUri key to point to server core address and port. (You can use localhost:5016 to get the server working, but will need to use the server name or IP address to enable clients to access the report server.)
+1. Start the v16 legacy server. In the startup (*) screen, use Ctrl+R gosub82 to import legacy data. Verify number of records imported matches report 7-1. If multiple companies, for each company use Alt+C to select the company, and repeat the legacy data import.
+1. If there are custom tables to import into SQL,
+    - Stop the legacy server running in Server.Core.
+    - Start the v15 server, rerun report 7-10, and select the custom tables when it asks for "File characters". 
+    - Import into Server Core by using Bulk Import but only the "Import" function; skip the others. When done, in the "Database Export" folder for the company, rename the SQL script files to add ".completed" on the end so the unwanted functions in Bulk Import will no longer be highlighted.
+    - Stop the v15 server and start the legacy server from Server.Core.
+1. Under Setup > Company > Reports, (Repeat for each company)
+    - Get updates
+    - Auto add categories
+    - Migrate auth
+    - Get stylesheets.
+1. Set roles and reports for all users; can set for all categories, but not global all. The customer's admin user should be different from the one we use.
+1. (Remove this step if the problem is resolved.) Manually enter port data ('008), which did not come across.
+1. (Remove this step if the problem is resolved.) Get the 0 file tables (the records come across but not the file tables): In v15 data Alt+Y into 00common.dat, run 8-42 on file 00, whole record, for all ABC_File! records. In v16 run 7-42 to import.
+1. For Client 5, in the company setup in Server Core, enter the Client 5 URL.
+1. Run General Ledger Posting and Balance Verification Report before any new transactions are entered. Repeat for each company. (NOTE: This seems to erroneously report out-of-balance conditions in the oldest G/L period that was open on the G screen. Run a current balance sheet from v15 and v16 and make sure they match.)
 
 ### Troubleshooting
 If server core does not auto start when Windows starts, or you cannot start the service manually, run the following command in the installation directory. `ABCSoftware.Server.Core.exe --Environment=Development --Console`  This will attempt to start Server.Core in development mode and will output detailed log/error messages. You can shut it down by pressing `Ctrl+C`
 
 Legacy servers can be managed in the Server Core Settings. Be sure to enter the .fmt file name, as the server core doesn't like bad data. The server.config in each legacy server must have a "webServerUri" key pointing to the server core address and port. If the legacy server has an error obtaining a token check this setting. This address is also used to dispatch reports from Client4, so localhost:5016 will probably not work.
-
-# Updating Clients
-1. For Client4, update to the latest version for v16. In Advanced Setup Options, set Custom Browser to Chrome. You can update the clients even before updating the server; it may just show some anomalies on the startup (*) screen.
-2. For Client5, update any shortcuts to go to the new Server Core, which will redirect to the Client 5 URL specified for the company.
