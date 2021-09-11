@@ -24,8 +24,14 @@ This can be done while waiting on the Server.Core and PostgreSQL installers.
 1. Open a browser to [http://localhost:5016](http://localhost:5016) and register a new user. The first user is automatically granted System Administrator privileges. The user name should be one that the customer is not already using in their ABC database, or it will get overwritten. So avoid generic names like "admin".
 1. Stop the Legacy ABC Server (or service) if running.
 1. Make a backup copy of the current Server folder.
-1. If uninstalling ABC Server v15 (highly recommended), make a working copy of the Server folder. Make sure you can still run the v15 legacy server from the renamed folder (if using the authorization shortcut for this, make sure it is set to run in the renamed folder). This is the server from which you will export the v15 data for import into v16. Uninstall ABC Server 15. Delete the original Server folder.
-1. Create a new Server folder from the LegacyServer folder (found in the ABC Server Core 16 folder). Copy in the customer's netw.exp and custom FMT file.
+1. If uninstalling ABC Server v15 (highly recommended),
+    - Make a working copy of the Server folder. Make sure you can still run the v15 legacy server from the renamed folder (if using the authorization shortcut for this, make sure it is set to run in the renamed folder). This is the server from which you will export the v15 data for import into v16. 
+    - Uninstall ABC Server 15.
+    - Delete the original Server folder.
+1. Create a new Server folder from the LegacyServer folder (found in the ABC Server Core 16 folder). 
+    - Copy in the customer's netw.exp and custom FMT file.
+    - In server.config, set webServerUri key to point to server core address and port. (You can use localhost:5016 to get the server working, but will need to use the server name or IP address to enable clients to access the report server.)
+
 1. In Server Core, add a Legacy Server using the new server folder created in the last step. Specify the custom FMT file name. Make sure Legacy Server Number is set the same (typically 1) in the "Legacy Servers" setting, in the setting for each company, and in the new server.config file.
 
 # Moving the Data to Server.Core
@@ -38,11 +44,17 @@ This can be done while waiting on the Server.Core and PostgreSQL installers.
 1. Run 7-10 accepting all default options and choose B)rowser output (other output methods DO NOT WORK). Save a copy of the output for later reference. Repeat this step for each company in the Legacy Server.
 
 ### Import Data into Server.Core
-1. Start Server Core in your browser. Click `Settings` in the top right corner. Click Bulk Import.
+1. Open Server.Core in your browser. 
+1. Click `Settings` in the top right corner. 
+1. Click Bulk Import.
 1. Make sure the legacy server configuration is selected at the top.
-1. Click the functions from left to right: Create Record, Create DB, Import Data, Migrate. Make sure there are no errors, and all migrations have been applied. Repeat for each company.
+1. Click the functions from left to right: 
+    - Create Record
+    - Create DB
+    - Import Data
+    - Migrate 
+    - Make sure there are no errors, and all migrations have been applied. (Repeat for each company)
 1. If you need to rerun the process because of errors, in Server Core delete the company and its database, and go back to rerun 7-10.
-1. In the new server.config, set webServerUri key to point to server core address and port. (You can use localhost:5016 to get the server working, but will need to use the server name or IP address to enable clients to access the report server.)
 1. Start the v16 legacy server. In the startup (*) screen, use Ctrl+R gosub82 to import legacy data. Verify number of records imported matches report 7-1. If multiple companies, for each company use Alt+C to select the company, and repeat the legacy data import.
 1. If there are custom tables to import into SQL,
     - Stop the legacy server running in Server.Core.
