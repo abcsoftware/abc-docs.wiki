@@ -32,7 +32,7 @@ This can be done while waiting on the Server.Core and PostgreSQL installers.
     - Copy in the customer's netw.exp and custom FMT file.
     - In server.config, set webServerUri key to point to server core address and port. (You can use localhost:5016 to get the server working, but will need to use the server name or IP address to enable clients to access the report server.)
 
-1. In Server Core, add a Legacy Server using the new server folder created in the last step. Specify the custom FMT file name. Make sure Legacy Server Number is set the same (typically 1) in the "Legacy Servers" setting, in the setting for each company, and in the new server.config file.
+1. In Server Core, add a Legacy Server using the new server folder created in the last step. Specify the custom FMT file name. Make sure Legacy Server Number is set the same (typically 1) as the setting the server.config file.
 
 # Moving the Data to Server.Core
 ### Export from v15
