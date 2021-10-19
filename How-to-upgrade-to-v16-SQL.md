@@ -79,3 +79,10 @@ This can be done while waiting on the Server.Core and PostgreSQL installers.
 If server core does not auto start when Windows starts, or you cannot start the service manually, run the following command in the installation directory. `ABCSoftware.Server.Core.exe --Environment=Development --Console`  This will attempt to start Server.Core in development mode and will output detailed log/error messages. You can shut it down by pressing `Ctrl+C`
 
 Legacy servers can be managed in the Server Core Settings. Be sure to enter the .fmt file name, as the server core doesn't like bad data. The server.config in each legacy server must have a "webServerUri" key pointing to the server core address and port. If the legacy server has an error obtaining a token check this setting. This address is also used to dispatch reports from Client4, so localhost:5016 will probably not work unless this is a single user system.
+
+### Upgrading from Version 16 prior to 16.7.45
+Version 16.7.45 and later require an updated version of ABC PostgreSQL (12.8) which includes PostGIS. This extension enables geographic and spatial storage fields and calculations which are used in geocoding addresses.
+
+1. Open Windows Services and stop the ABC PostgreSQL 12 and ABC Server Core services.
+1. Uninstall ABC PostgreSQL 12.1
+1. Install the newest version of Server Core which will also automatically install ABC PostgreSQL 12.8
