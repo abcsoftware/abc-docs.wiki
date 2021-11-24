@@ -8,6 +8,8 @@ You may need to enable Powershell script execution in Windows. See Google or her
 
 https://windowsloop.com/enable-powershell-scripts-execution-windows-10/
 
+Note: The compress-archive part of the script has a 2GB limit. 
+
 Test the command line to ensure scripts are enabled and the password is working:
 
 C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -File "C:\ABC Software\ABC Postgresql 12\psql_backup.ps1"
