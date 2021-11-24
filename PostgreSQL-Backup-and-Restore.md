@@ -8,13 +8,13 @@ You may need to enable Powershell script execution in Windows. See Google or her
 
 https://windowsloop.com/enable-powershell-scripts-execution-windows-10/
 
-Note: The compress-archive part of the script has a 2GB limit. 
+Note: The compress-archive part of the script has a 2GB limit. The Syncback SE method does not have this limitation.
 
 Test the command line to ensure scripts are enabled and the password is working:
 
 C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -File "C:\ABC Software\ABC Postgresql 12\psql_backup.ps1"
 
-In Task Scheduler:
+**In Task Scheduler:**
 
 1. Create Basic Task
 2. Enter Backup ABC SQL in Name. Click Next.
@@ -27,13 +27,13 @@ In Task Scheduler:
 9. Test by running the task.
 10. Monitor daily backups.
 
-Using Syncback SE:
+**Using Syncback SE:**
 
 You can add the cluster dump command as a command to complete before a Syncback profile is run. This is a good way to push all of the legacy data files and the SQL backup file to a backup server.
 The command to Run before profile is:
 "C:\ABC Software\ABC Postgresql 12\PostgreSQL\bin\pg_dumpall.exe" --clean --if-exists -U postgres -h localhost -p 4012 -f "C:\ABC Software\ABC Postgresql 12\Backups\abc_for_backup_server.sql"
 
-How to restore:
+**How to restore:**
 
 Since the plain text backups can be very large, you may not be able to execute the script from ABC Toolbox or pgadmin.
 You can execute the script via command line.
@@ -44,7 +44,7 @@ How to restore.
 4. Example: `psql -h localhost -p 5432 -U posgres -f \abcfile\noltbackup.sql`
 5. Enter the password if prompted.
 
-Earlier info:
+**Earlier info:**
 
 You can backup and restore PostgreSQL databases with command line and pgadmin functions.
 Here's a suggested backup procedure that provides a file that allows flexibility in restoring.
