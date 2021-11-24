@@ -1,8 +1,8 @@
 The ABC Server Core Installer includes a Powershell script for backing up the Postgresql database cluster. You can create a Windows Scheduled Task to run the script automatically each night.
 
-To enable running without user interaction you'll need to enter the password in the file C:\Users\<user name>\AppData\Roaming\postgresql\pgpass.conf like this:
+To enable running without user interaction you'll need to enter the password in the file `C:\Users\<user name>\AppData\Roaming\postgresql\pgpass.conf` like this:
 
-localhost:4012:*:postgres:<password>
+`localhost:4012:*:postgres:<password>`
 
 You may need to enable Powershell script execution in Windows. See Google or here: 
 
@@ -12,7 +12,7 @@ Note: The compress-archive part of the script has a 2GB limit. The Syncback SE m
 
 Test the command line to ensure scripts are enabled and the password is working:
 
-C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -File "C:\ABC Software\ABC Postgresql 12\psql_backup.ps1"
+`C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -File "C:\ABC Software\ABC Postgresql 12\psql_backup.ps1"`
 
 **In Task Scheduler:**
 
@@ -21,8 +21,8 @@ C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -File "C:\ABC Software
 3. Select Daily and click Next.
 4. Set start date and time and click Next.
 5. Select Start a program and click Next.
-6. Enter C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe for the program.
-7. Enter -File "C:\ABC Software\ABC Postgresql 12\psql_backup.ps1" for Add arguments.
+6. Enter `C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe` for the program.
+7. Enter `-File "C:\ABC Software\ABC Postgresql 12\psql_backup.ps1"` for Add arguments.
 8. Click Next and Finish.
 9. Test by running the task.
 10. Monitor daily backups.
@@ -31,7 +31,7 @@ C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -File "C:\ABC Software
 
 You can add the cluster dump command as a command to complete before a Syncback profile is run. This is a good way to push all of the legacy data files and the SQL backup file to a backup server.
 The command to Run before profile is:
-"C:\ABC Software\ABC Postgresql 12\PostgreSQL\bin\pg_dumpall.exe" --clean --if-exists -U postgres -h localhost -p 4012 -f "C:\ABC Software\ABC Postgresql 12\Backups\abc_for_backup_server.sql"
+`"C:\ABC Software\ABC Postgresql 12\PostgreSQL\bin\pg_dumpall.exe" --clean --if-exists -U postgres -h localhost -p 4012 -f "C:\ABC Software\ABC Postgresql 12\Backups\abc_for_backup_server.sql"`
 
 **How to restore:**
 
