@@ -19,7 +19,7 @@ This can be done while waiting on the Server.Core and PostgreSQL installers.
 1. Make all passwords strong: 6 characters, upper and lower case, digit.
 
 ### Installation / Setup Procedures
-1. Install [ABCSoftware.Server.Core](https://www.abcsoftware.us/tools/installers/servers/version16) - which (optionally) includes ABC PostgreSQL. For security, the master password for Server Core / PostgreSQL should be unique to this customer's system.
+1. Install [ABCSoftware.Server.Core](https://www.abcsoftware.us/tools/installers/servers/version16) - which (optionally) includes ABC PostgreSQL. For security, the master password for Server Core / PostgreSQL should be unique to this customer's system. You'll need to enter the password in the PostgreSQL installer and again in the super user credentials.
 1. (Optional) Install pgAdmin.
 1. Open a browser to [http://localhost:5016](http://localhost:5016) and register a new user. The first user is automatically granted System Administrator privileges. The user name should be one that the customer is not already using in their ABC database, or it will get overwritten. So avoid generic names like "admin".
 1. Stop the Legacy ABC Server (or service) if running.
