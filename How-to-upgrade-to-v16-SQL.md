@@ -88,8 +88,8 @@ Version 16.7.45 and later require an updated version of ABC PostgreSQL (12.8) wh
 1. Install the newest version of Server Core which will also automatically install ABC PostgreSQL 12.8
 
 # Cash to Accrual Sales Tax Conversion
-If the customer was using Report 3-39 to calculate sales tax collected for reporting purposes, they will need to switch to using the new 3-5 report. 
-* For the first period when they switch, use the query below to calculate the remaining accrual portion that needs to be paid for that period. Set the `ending_date` to the last day of the period to be reported and the `prior_ending_deposit_id` to the last `deposit.id` which they used on their last 3-39 report. 
+If the customer was using report 3-39 to calculate sales tax collected for reporting purposes, they will need to switch to using the new 3-5 report. 
+* For the first tax reporting period after the upgrade to version 16, use the query below to calculate the accrual portion that needs to be paid for that period. Set the `ending_date` to the last day of the period to be reported and the `prior_ending_deposit_id` to the last `deposit.id` which they used on their last 3-39 report. 
 * All future periods will be reported using the 3-5 report.
 
 ```SQL
