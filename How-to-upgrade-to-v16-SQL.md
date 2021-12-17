@@ -86,3 +86,63 @@ Version 16.7.45 and later require an updated version of ABC PostgreSQL (12.8) wh
 1. Open Windows Services and stop the ABC PostgreSQL 12 and ABC Server Core services.
 1. Uninstall ABC PostgreSQL 12.1
 1. Install the newest version of Server Core which will also automatically install ABC PostgreSQL 12.8
+
+### Cash to Accrual Sales Tax Conversion
+If the customer was using Report 3-39 to calculate sales tax collected for reporting purposes, they will need to switch to using 3-5. For the first period when they switch, use the query below to calculate remaining accrual portion that needs to be paid from prior periods. Simply set the `ending_date` to the end of the period to be reported and the `prior_ending_deposit_id` to the last `deposit.id` which they reported using 3-39.
+
+```SQL
+WITH parameters(ending_date, prior_ending_deposit_id) AS (
+	values('2021-08-31'::date, 45440)
+), invoice_payments AS (
+	SELECT i.id, customer_id, date, total_invoice, d.id AS deposit_id, COALESCE(payment_applied + discount_applied, 0.00) AS payment
+	FROM invoice AS i
+	LEFT JOIN deposit_detail AS d ON d.invoice_id = i.id,
+		parameters
+	WHERE date <= ending_date AND discount_earned <> 'o'
+	ORDER BY i.id DESC, d.id DESC
+), prior_tax_paid AS (
+	SELECT id, customer_id, date, total_invoice, SUM(CASE WHEN deposit_id <= prior_ending_deposit_id THEN payment ELSE 0.00 END) AS paid_tax_on
+	FROM invoice_payments, parameters
+	GROUP BY id, customer_id, date, total_invoice
+	ORDER BY id DESC
+), unpaid_portions AS (
+	SELECT *, ((total_invoice - paid_tax_on) / total_invoice)::numeric(28,6) AS unpaid_portion
+	FROM prior_tax_paid
+	WHERE total_invoice <> paid_tax_on
+	ORDER BY paid_tax_on DESC
+), details AS (
+	SELECT invoice_detail.* 
+	FROM invoice_detail
+	JOIN unpaid_portions AS t ON t.id = invoice_detail.id
+	WHERE taxable_and_weight ->> 'taxable' IN ('X', 'M')
+), tax_collected_detail AS (
+	SELECT *, 
+		(total_invoice * unpaid_portion)::numeric(28,2) AS prorated_total_invoice,
+		(taxable_amount * unpaid_portion)::numeric(28,2) AS prorated_taxable_amount,
+		(tax_collected * unpaid_portion)::numeric(28,2) AS prorated_tax_collected
+	FROM (
+		SELECT unpaid_portions.*, COALESCE(list_price, 0.00) AS taxable_amount, COALESCE(amount,0.00) AS tax_collected
+		FROM unpaid_portions
+		LEFT JOIN details ON details.id = unpaid_portions.id
+		ORDER BY unpaid_portions.id
+	) t
+)
+SELECT *
+FROM (
+	SELECT id, customer_id, date, total_invoice, paid_tax_on, unpaid_portion, taxable_amount, tax_collected,
+		prorated_total_invoice, prorated_taxable_amount, prorated_tax_collected
+	FROM tax_collected_detail
+
+	UNION
+
+	SELECT NULL::bigint AS id, 'Totals as of deposit_id: ' || prior_ending_deposit_id AS customer_id, ending_date, totals.*
+	FROM (
+		SELECT 
+			SUM(total_invoice) AS total_invoice, SUM(paid_tax_on) AS paid_tax_on, SUM(NULL::numeric(28,2)) AS unpaid_portion, 
+			SUM(taxable_amount) AS taxable_amount, SUM(tax_collected) AS tax_collected, SUM(prorated_total_invoice) AS prorated_total_invoice,
+			SUM(prorated_taxable_amount) AS prorated_taxable_amount, SUM(prorated_tax_collected) AS prorated_tax_collected
+		FROM tax_collected_detail
+	) totals, parameters
+) add_total_line
+ORDER BY id IS NULL DESC, id
+```
