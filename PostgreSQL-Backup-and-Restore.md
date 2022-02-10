@@ -57,3 +57,7 @@ With pgadmin4:
 4. Under Format, choose plain. This creates a script file that can be executed on "any" Postgres server.
 5. Under Dump Options, change the Include CREATE DATABASE statement option to Yes.
 6. Click Backup. Wait for Successfully Completed.
+
+## Using SyncBack
+Put the following command in the "Run Program before option" in the profile:
+`C:\ABC Software\ABC Postgresql 12\PostgreSQL\bin\pg_dumpall.exe" --clean --if-exists -U postgres -h localhost -p 4012 -f "C:\ABC Software\Server\SQL Backups\abc_for_backup_server.sql`
