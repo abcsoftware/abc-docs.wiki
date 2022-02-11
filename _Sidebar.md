@@ -16,7 +16,7 @@
     - [Receipt printers](./receipt-printers)
     - [Card readers](./card-readers)
 * [Printers](./printers)
-* [SyncBack](./syncback)
+* [SyncBack](./SyncBack-for-ABC-Version-15-and-Prior)
 * [RS232 transfer](./rs232-transfer)
 * [Remote sync](./remote-sync)
 * [Adding custom lookups](./adding-custom-lookups)
