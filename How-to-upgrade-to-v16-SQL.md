@@ -149,3 +149,7 @@ FROM (
 ) add_total_line
 ORDER BY id IS NULL DESC, id
 ```
+# Secure Access
+You should set up secure access to the server, even if the customer does not permit access from the web. If you do not, clicking links in reports will always pop up a message asking if you are sure you want to allow it.
+
+See https://github.com/abcsoftware/abc-docs/wiki/Using-SSL-Certificates-in-Server-Core for instructions.
