@@ -9,8 +9,8 @@ Instructions on importing an origin certificate from CloudFlare.
         "Https": {
             "Url": "http://127.0.0.1:5016"
             "Certificate": {
-                "Path": "C:\\temp\\cloud.pfx",
-                "Password": "123456"
+                "Path": "C:\\<path_to_certificate_file>\\cert.pfx",
+                "Password": "<the password you specified>"
             }
         }
     }
