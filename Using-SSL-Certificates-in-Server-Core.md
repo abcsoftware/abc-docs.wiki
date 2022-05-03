@@ -1,3 +1,9 @@
+# Using [Let's Encrypt](https://letsencrypt.org/)
+Let's Encrypt is a nonprofit Certificate Authority providing TLS certificates to millions of websites for free. Server.Core supports auto configuring and renewing SSL certificates from Let's Encrypt. To enable this:
+1. Forward ports 80 and 443 in your router to the ABC Server.
+1. Copy the `LettuceEncrypt` section of the `appsettings.json` file into `appconfig.json` and add your DNS name to the `DomainNames` array.
+1. Restart the Server.Core service.
+
 # Using a Self Signed Certificate
 1. Open PowerShell as Administrator
 1. Run `$cert = New-SelfSignedCertificate -CertStoreLocation cert:\localmachine\my -DnsName <your-dns-name> -NotAfter (Get-Date).AddYears(25)` to create the certificate and add it to your local certificate store. Additional DNS names can be added using commas as delimiters. You can view it by clicking "Start" and opening "Manage Computer Certificates". It will be listed under Certificates - Local Computer > Personal > Certificates.
