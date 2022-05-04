@@ -88,6 +88,18 @@ Version 16.7.45 and later require an updated version of ABC PostgreSQL (12.8) wh
 1. Uninstall ABC PostgreSQL 12.1
 1. Install the newest version of Server Core which will also automatically install ABC PostgreSQL 12.8
 
+### Upgrading from Version 16 prior to 16.7.79
+Version 16.7.79 and later changed the way configurations are stored for integrations with other software (mapping, address geo-coding, etc). If you were using any of these features prior to 16.7.79,
+
+1. Open pgAdmin and run the following query to retrieve your API keys.
+```SQL
+SELECT module, namespace, id, value
+FROM configurations
+WHERE module = 'legacy_configuration'
+```
+2. Enter them in the new configuration interface.
+3. Delete the legacy records from the query above.
+
 # Cash to Accrual Sales Tax Conversion
 If the customer was using report 3-39 to calculate sales tax collected for reporting purposes, they will need to switch to using the new 3-5 report. 
 * For the first tax reporting period after the upgrade to version 16, use the query below to calculate the accrual portion that needs to be paid for that period. Set the `ending_date` to the last day of the period to be reported and the `prior_ending_deposit_id` to the last `deposit.id` which they used on their last 3-39 report. 
