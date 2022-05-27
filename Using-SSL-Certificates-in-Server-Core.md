@@ -2,6 +2,7 @@
 Let's Encrypt is a nonprofit Certificate Authority providing TLS certificates to millions of websites for free. Server.Core supports auto configuring and renewing SSL certificates from Let's Encrypt. To enable this:
 1. Forward ports 80 and 443 in your router to the ABC Server.
 1. Copy the `LettuceEncrypt` section of the `appsettings.json` file into `appconfig.json` and add your DNS name to the `DomainNames` array.
+1. Add email address.
 1. Restart the Server.Core service.
 
 # Using a Self Signed Certificate
