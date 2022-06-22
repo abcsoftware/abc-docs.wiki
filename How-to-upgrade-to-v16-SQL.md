@@ -56,12 +56,13 @@ This can be done while waiting on the Server.Core and PostgreSQL installers.
     - Make sure there are no errors, and all migrations have been applied. (Repeat for each company)
 1. If you need to rerun the process because of errors, in Server Core delete the company and its database, and go back to rerun 7-10.
 1. Start the v16 legacy server. In the startup (*) screen, use Ctrl+R gosub82 to import legacy data. Verify number of records imported matches report 7-1. If multiple companies, for each company use Alt+C to select the company, and repeat the legacy data import.
-1. If there are custom tables to import into SQL,
+1. If there are custom tables to import into SQL(this only applies to SQL, if custom stays in CRAM see below,
     - Stop the legacy server running in Server.Core.
     - In the FMT for the v16 legacy server, change '04212.crm to concatenate a list of custom file tables after the ScreenGosub,"7","71".
     - Start the v15 server, rerun report 7-10, and select the custom tables when it asks for "File characters". 
     - Import into Server Core by using Bulk Import but only the "Import" function; skip the others. When done, in the "Database Export" folder for the company, rename the SQL script files to add ".completed" on the end so the unwanted functions in Bulk Import will no longer be highlighted.
     - Stop the v15 server and start the legacy server from Server.Core.
+    - For custom file tables that stay in CRAM that 7-10 did not export just use 8-42 and 7-42.
 1. Under Setup > Company > Reports, (Repeat for each company)
     - Get updates
     - Auto add categories
