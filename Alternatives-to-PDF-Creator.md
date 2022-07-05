@@ -1,6 +1,6 @@
-PDF Creator is a free PDF printer with an API that allowed access for PDF functionality in ABC. In the past it was included with ABC Client 4 installers. Version 14 auto-configures it for PDF creation when present. Version 15 auto-configures if for both PDF creation and emailing.
+PDF Creator is a free PDF printer with an API that allowed access for PDF functionality in ABC. In the past it was included with ABC Client 4 installers. Version 14 auto-configures it for PDF creation when present. Version 15 auto-configures it for both PDF creation and emailing.
 
-We have removed it in recent versions of ABC Client 4 installers because it is blocked by most antivirus software. PDF Creator includes bundled adware. ABC's client installer automatically installed it without that annoyance. You can still download and install it manually by turning off antivirus software temporarily, or excluding a folder from AV scans. Be sure to uncheck any adware options.
+We have removed it in recent versions of ABC Client 4 installers because it is blocked by most antivirus software. PDF Creator includes bundled adware. ABC's client installer automatically installed it without that annoyance. You can still download and install it manually by turning off antivirus software temporarily, or excluding a folder from AV scans. (Suggestion: Download it with Edge and click the options to ignore the warnings and allow it to run.) Be sure to uncheck any adware options.
 
 You may want to use a different PDF printer in ABC. To work with ABC, a PDF printer needs to be able to automatically name the PDF to the document name, save it to a specified folder without prompting the user, and not open it.
 
