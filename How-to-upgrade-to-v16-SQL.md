@@ -89,6 +89,8 @@ Version 16.7.45 and later require an updated version of ABC PostgreSQL (12.8) wh
 1. Uninstall ABC PostgreSQL 12.1
 1. Install the newest version of Server Core which will also automatically install ABC PostgreSQL 12.8
 
+### Upgrading from Version 16.7.56 to 16.7.100 couldn't start the service. Error was 42P01: relation "configurations" does not exist
+
 ### Upgrading from Version 16 prior to 16.7.79
 Version 16.7.79 and later changed the way configurations are stored for integrations with other software (mapping, address geo-coding, etc). If you were using any of these features prior to 16.7.79,
 
