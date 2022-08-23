@@ -17,6 +17,7 @@ This can be done while waiting on the Server.Core and PostgreSQL installers.
 1. Make sure ALL posting reports have been run.
 1. Delete any user names ending in "|": use Ctrl+R &0=031.0 delete"031"
 1. Make all passwords strong: 6 characters, upper and lower case, digit.
+1. Run a custom utility to save custom data fields into the W screen if any data needs to be moved in the standard SQL data model.
 
 ### Installation / Setup Procedures
 1. Install [ABCSoftware.Server.Core](https://www.abcsoftware.us/tools/installers/servers/version16) - which (optionally) includes ABC PostgreSQL. For security, the master password for Server Core / PostgreSQL should be unique to this customer's system. You'll need to enter the password in the PostgreSQL installer and again in the super user credentials.
@@ -55,7 +56,9 @@ This can be done while waiting on the Server.Core and PostgreSQL installers.
     - Migrate 
     - Make sure there are no errors, and all migrations have been applied. (Repeat for each company)
 1. If you need to rerun the process because of errors, in Server Core delete the company and its database, and go back to rerun 7-10.
-1. Start the v16 legacy server. In the startup (*) screen, use Ctrl+R gosub82 to import legacy data. Verify number of records imported matches report 7-1. If multiple companies, for each company use Alt+C to select the company, and repeat the legacy data import.
+1. Start the v16 legacy server. In the startup (*) screen, use Ctrl+R gosub82 to import legacy data. Verify number of records imported matches report 7-
+1. Run custom utility, if any, to move saved custom fields from W file into SQL data model.
+1. If multiple companies, for each company use Alt+C to select the company, and repeat the legacy data import.
 1. If there are custom tables to import into SQL(this only applies to SQL, if custom stays in CRAM see below,
     - Stop the legacy server running in Server.Core.
     - In the FMT for the v16 legacy server, change '04212.crm to concatenate a list of custom file tables after the ScreenGosub,"7","71".
