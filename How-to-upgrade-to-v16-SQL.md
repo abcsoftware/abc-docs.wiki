@@ -171,3 +171,19 @@ ORDER BY id IS NULL DESC, id
 You should set up secure access to the server, even if the customer does not permit access from the web. If you do not, clicking links in reports will always pop up a message asking if you are sure you want to allow it.
 
 See https://github.com/abcsoftware/abc-docs/wiki/Using-SSL-Certificates-in-Server-Core for instructions.
+
+# Fix NIA
+We have had a few instances where a customer was out of balance in V16. The only way to bring it back to balance was to correct a payment record. The NIA, payment amount, and payment applied, did not add up. Here is the SQL query to update any records like this:
+
+```SQL
+WITH details AS (
+	SELECT h.id, amount, amount_not_applied, total_discount, gl_amount, SUM(payment_applied) AS payment_applied, SUM(discount_applied) AS discount_applied
+	FROM deposit h
+	LEFT JOIN deposit_detail d ON d.id = h.id
+	GROUP BY h.id, amount, amount_not_applied, total_discount, gl_amount
+)
+UPDATE deposit 
+SET amount_not_applied = d.amount - d.gl_amount - d.payment_applied
+FROM (SELECT * FROM details WHERE amount - gl_amount - payment_applied <> amount_not_applied)d
+WHERE deposit.id = d.id
+```
