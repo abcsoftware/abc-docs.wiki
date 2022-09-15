@@ -4,6 +4,35 @@ Let's Encrypt is a nonprofit Certificate Authority providing TLS certificates to
 1. Copy the `LettuceEncrypt` section of the `appsettings.json` file into `appconfig.json` and add your DNS name to the `DomainNames` array.
 1. Add email address.
 1. Restart the Server.Core service.
+# appconfig.json
+```
+{
+  "ConnectionStrings": { 
+    "DefaultConnection": "Server=localhost;Port=4012;Database=abcserver.core_v16.5;User Id=postgres;Password=123456;"
+  },
+  "Kestrel": {
+    "KnownProxies": [
+       "127.0.0.1"
+    ],
+    "Endpoints": {
+      "Https": {
+        "Url": "https://abc.abc.dev"
+      }
+    }
+  },
+  "LettuceEncrypt": {
+  // Set this to automatically accept the terms of service of your certificate authority.
+  // If you don't set this in config, you will need to press "y" whenever the application starts
+  "AcceptTermsOfService": true,
+  // You must at least one domain name
+  "DomainNames": [abc.abc.dev],
+  // You must specify an email address to register with the certificate authority
+  "EmailAddress": "abc@abc.com",
+    "CertificateLocation": "C:\\ABC Software\\certificates",
+    "CertificatePassword": "xQT9iVMOhUPM5BjOf16d5RLk13Dyb7"
+  }
+}
+``
 
 # Using a Self Signed Certificate
 1. Open PowerShell as Administrator
