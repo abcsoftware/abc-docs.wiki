@@ -32,7 +32,7 @@ Let's Encrypt is a nonprofit Certificate Authority providing TLS certificates to
     "CertificatePassword": "xQT9iVMOhUPM5BjOf16d5RLk13Dyb7"
   }
 }
-``
+```
 
 # Using a Self Signed Certificate
 1. Open PowerShell as Administrator
