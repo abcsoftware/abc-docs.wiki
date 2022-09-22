@@ -4,7 +4,7 @@ To enable running SQL backups without user interaction you'll need to enter the 
 
 `localhost:4012:*:postgres:<password>`
 
-##Using Syncback SE:##
+**Using Syncback SE:**
 
 You can add the cluster dump command as a command to complete before a Syncback profile is run. This is a good way to push all of the legacy data files and the SQL backup file to a backup server.
 
@@ -22,7 +22,7 @@ How to restore.
 4. Example: `psql -h localhost -p 4012 -U posgres -f \abcfile\abc_postgresql_backup.sql`
 5. Enter the password if prompted.
 
-**Earlier Information:**
+**Deprecated Powershell Script:**
 
 A Powershell script for backing up the Postgresql database cluster is available. You can create a Windows Scheduled Task to run the script automatically each night.
 
