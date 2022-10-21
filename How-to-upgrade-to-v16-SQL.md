@@ -18,6 +18,7 @@ This can be done while waiting on the Server.Core and PostgreSQL installers.
 1. Delete any user names ending in "|": use Ctrl+R &0=031.0 delete"031"
 1. Make all passwords strong: 6 characters, upper and lower case, digit.
 1. Run a custom utility to save custom data fields into the W screen if any data needs to be moved in the standard SQL data model.
+1. Check that all bank ledgers have an ending closeout entry. If the most recent Preiod Total is non-zero it works.
 
 ### Installation / Setup Procedures
 1. Install [ABCSoftware.Server.Core](https://www.abcsoftware.us/tools/installers/servers/version16) - which (optionally) includes ABC PostgreSQL. For security, the master password for Server Core / PostgreSQL should be unique to this customer's system. You'll need to enter the password in the PostgreSQL installer and again in the super user credentials.
