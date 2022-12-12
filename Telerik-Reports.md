@@ -30,6 +30,8 @@ Following is a list of parameters the programmed is designed to decode and set t
                 today  
                 yesterday
                 tomorrow
+          Or check the file here to see if there are any updates: C:\abccode\abc_server-core\Core\Modules\Reports\Services\ABCReportResolver.cs
+
 Here is how you would enter a default parameter to use the previous month:
 
  &startDateA=startoflastmonth&endDateA=endoflastmonth
