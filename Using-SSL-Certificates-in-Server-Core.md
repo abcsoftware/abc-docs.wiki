@@ -3,8 +3,8 @@ Let's Encrypt is a nonprofit Certificate Authority providing TLS certificates to
 1. Forward ports 80 and 443 in your router to the ABC Server.
 1. Implement a domain name for the WAN address. The same name needs to work for internal access to the ABC Server.
 1. Copy the `LettuceEncrypt` section of the `appsettings.json` file into `appconfig.json` and add your DNS name to the `DomainNames` array.
-1. Add email address. (add more detail here)
-1. Enable the https endpoint in the `Kestrel` section. (add more detail here)
+1. Add email address. (as shown in the file snippet below)
+1. Enable the https endpoint in the `Kestrel` section. (as shown in the file snippet below)
 1. Edit the legacy server(s) to use the https and domain name for the Web Server URI.
 1. Restart the Server.Core service.
 # appconfig.json
