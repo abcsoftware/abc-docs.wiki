@@ -1,8 +1,10 @@
 # Using [Let's Encrypt](https://letsencrypt.org/)
 Let's Encrypt is a nonprofit Certificate Authority providing TLS certificates to millions of websites for free. Server.Core supports auto configuring and renewing SSL certificates from Let's Encrypt. To enable this:
 1. Forward ports 80 and 443 in your router to the ABC Server.
+1. Implement a domain name for the WAN address.
 1. Copy the `LettuceEncrypt` section of the `appsettings.json` file into `appconfig.json` and add your DNS name to the `DomainNames` array.
 1. Add email address.
+1. Enable the https endpoint in the `Kestrel` section. (add more detail here)
 1. Restart the Server.Core service.
 # appconfig.json
 ```
