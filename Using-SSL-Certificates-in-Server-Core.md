@@ -20,6 +20,9 @@ Let's Encrypt is a nonprofit Certificate Authority providing TLS certificates to
     "Endpoints": {
       "Https": {
         "Url": "https://abc.abc.dev"
+      },
+      "Http": {
+        "Url": "http://abc.abc.dev"
       }
     }
   },
