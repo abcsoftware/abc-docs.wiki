@@ -31,7 +31,7 @@ Let's Encrypt is a nonprofit Certificate Authority providing TLS certificates to
   // If you don't set this in config, you will need to press "y" whenever the application starts
   "AcceptTermsOfService": true,
   // You must at least one domain name
-  "DomainNames": [abc.abc.dev],
+  "DomainNames": ["abc.abc.dev"],
   // You must specify an email address to register with the certificate authority
   "EmailAddress": "abc@abc.com",
     "CertificateLocation": "C:\\ABC Software\\certificates",
