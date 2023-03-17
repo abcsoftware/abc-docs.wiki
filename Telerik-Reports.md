@@ -32,7 +32,7 @@ Following is a list of parameters the programmed is designed to decode and set t
                 tomorrow
         
 
- An up to date list for developers can be found here: [Report Resolver](https://github.com/abcsoftware/abc_server.core/blob/8cb7d3f3f2b6728a157762231b60ab7cfcfb3b0d/Core/Modules/Reports/Services/ABCReportResolver.cs#L121)
+ An up to date list for developers can be found here: [Report Resolver](https://github.com/abcsoftware/abc_server.core/blob/develop/Core/Modules/Reports/Services/ABCReportResolver.cs)
 
 Here is how you would enter a default parameter to use the previous month:
 
