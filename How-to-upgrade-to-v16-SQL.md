@@ -98,6 +98,9 @@ Version 16.7.45 and later require an updated version of ABC PostgreSQL (12.0.8) 
 ### Upgrading from Version 16 prior to 16.7.79
 Version 16.7.79 and later changed the way configurations are stored for integrations with other software (mapping, address geo-coding, etc). If you were using any of these features prior to 16.7.79,
 
+### Upgrading from Version 16 prior to 16.7.125
+Version 16.7.125 changed the way search tables are built and requires re-indexing. After all migrations have been applied to all companies, restart the server and indexing will begin automatically.
+
 1. Open pgAdmin and run the following query to retrieve your API keys.
 ```SQL
 SELECT module, namespace, id, value
