@@ -32,3 +32,5 @@ If it says something like
 then the server isn't responding.
 
 Use with Chrome browser. On a device without a store account, download an APK file to install. Minimum version is unknown. Version 31 doesn't login. Version 59 works as of October 2017.
+
+Sometimes the app doesn't connect to the ABC Server because the certificate on the server was updated. You'll get an error like `Could not connect to the server. TypeError: Failed to fetch. ` Open Chrome, enter the ABC server URL (not the client URL). When you get the "Could not find the resource" message the connection is working.
