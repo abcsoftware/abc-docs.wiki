@@ -29,5 +29,5 @@
 * [Browser reports](./browser-reports)
 * [Remote access](./remote-access)
 * [Configure one-click email](./configure-one-click-email)
-* [Alternatives to PDF Creator](./alternatives-to-pdf-creator)
+* [PDF Creator and Alternatives](./pdf-creator-and-alternatives)
 * [Client 5 setup](./client-5-setup)
