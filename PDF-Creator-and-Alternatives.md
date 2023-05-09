@@ -1,4 +1,4 @@
-## PDF Creator
+# PDF Creator
 
 PDF Creator is a free PDF printer with an API that allowed access for PDF functionality in ABC.
 
@@ -13,12 +13,14 @@ We removed it in later versions of ABC Client 4 installers because it is blocked
 1. In `ABC Client Settings > Advanced Setup Options`, uncheck "Auto Configure PDF Creator."
 2. Download and install [PDFCreator](https://www.pdfforge.org/pdfcreator).
 3. In PDF Creator, click `Profiles`, select `<Default Profile>`.
-4. In `Save` settings, select "Automatic" save, Filename "<Title>", Target Directory "<My Documents>\My ABC Files\PDFs", Behavior for existing file "Overwrite files"; enable "Skip send actions that fail".
+4. In `Save` settings, select "Automatic" save, Filename `<Title>`, Target Directory `<My Documents>\My ABC Files\PDFs`, Behavior for existing file "Overwrite files"; check "Skip send actions that fail".
 5. Under `Actions` remove any actions listed so there are none.
 6. In `ABC Client Settings > Printer Settings > PDF Printer`, select the PDF Creator printer.
 7. PDF Architect is bundled with PDF Creator but may be uninstalled without affecting ABC.
 
-You may want to use a different PDF printer in ABC. To work with ABC, a PDF printer needs to be able to automatically name the PDF to the document name, save it to a specified folder without prompting the user, and not open it.
+# Alternatives
+
+Other PDF printers can be used in ABC. To work with ABC, a PDF printer needs to automatically name the PDF to the document name, save it to a specified folder without prompting the user, and not open it.
 
 ## WIN2PDF
 
