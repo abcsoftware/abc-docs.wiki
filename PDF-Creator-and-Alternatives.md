@@ -11,12 +11,11 @@ We removed it in later versions of ABC Client 4 installers because it is blocked
 ### Using PDFCreator (current version)
 
 1. In `ABC Client Settings > Advanced Setup Options`, uncheck "Auto Configure PDF Creator."
-2. Download and install [PDFCreator](https://www.pdfforge.org/pdfcreator).
+2. Download and install [PDFCreator](https://www.pdfforge.org/pdfcreator). It comes bundled with PDF Architect, but you may skip installing it: Click the gear for Advanced Settings and uncheck PDF Architect, and then click "Skip" if prompted again. You can also "Decline" other prompts for extra software.
 3. In PDF Creator, click `Profiles`, select `<Default Profile>`.
-4. In `Save` settings, select "Automatic" save, Filename `<Title>`, Target Directory `<My Documents>\My ABC Files\PDFs`, Behavior for existing file "Overwrite files"; check "Skip send actions that fail".
+4. In `Save` settings, select "Automatic" save, Filename `<Title>`, Target Directory `<MyDocuments>\My ABC Files\PDFs`, Behavior for existing file "Overwrite files"; check "Skip send actions that fail".
 5. Under `Actions` remove any actions listed so there are none.
 6. In `ABC Client Settings > Printer Settings > PDF Printer`, select the PDF Creator printer.
-7. PDF Architect is bundled with PDF Creator but may be uninstalled without affecting ABC.
 
 # Alternatives
 
