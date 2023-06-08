@@ -79,6 +79,7 @@ This can be done while waiting on the Server.Core and PostgreSQL installers.
 1. Run General Ledger Posting and Balance Verification Report before any new transactions are entered. Repeat for each company. (NOTE: This seems to erroneously report out-of-balance conditions in the oldest G/L period that was open on the G screen. Run a current balance sheet from v15 and v16 and make sure they match.)
 1. Make sure the sales start G/L is set correctly in the # screen so that the 4-18 works correctly. The sales start G/L must have MS in Statement 1. 
 1. For Client5 users, update any shortcuts to go to the new Server Core, which will redirect to the Client 5 URL specified for the company.
+1. !ALWAYS! Add an exception to the antivirus for the ABC Software folder.
 
 
 ### Troubleshooting
