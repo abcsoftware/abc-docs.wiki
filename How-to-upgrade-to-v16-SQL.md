@@ -23,7 +23,7 @@ This can be done while waiting on the Server.Core and PostgreSQL installers.
 ### Installation / Setup Procedures
 1. Install [ABCSoftware.Server.Core](https://www.abcsoftware.us/tools/installers/servers/version16) - which (optionally) includes ABC PostgreSQL. For security, the master password for Server Core / PostgreSQL should be unique to this customer's system. You'll need to enter the password in the PostgreSQL installer and again in the super user credentials.
 1. (Optional) Install pgAdmin.
-1. Open a browser to [http://localhost:5016](http://localhost:5016) and register a new user. The first user is automatically granted System Administrator privileges. The user name should be one that the customer is not already using in their ABC database, or it will get overwritten. So avoid generic names like "admin". If the dashboard page doesn't show the sidebar menu, try [http://localhost:5016/companies](http://localhost:5016/companies)
+1. Open a browser to [http://localhost:5016](http://localhost:5016) and register a new user. The first user is automatically granted System Administrator privileges. The user name should be one that the customer is not already using in their ABC database, or it will get overwritten. So avoid generic names like "admin". If the dashboard page doesn't show the sidebar menu, try refreshing the page. If the page is showing access denied, make sure that you are at the root of the webapp without any additional URL path segments. (note that navigating to the root will auto redirect you to /dashboard)
 1. Stop the Legacy ABC Server (or service) if running.
 1. Make a backup copy of the current Server folder.
 1. If uninstalling ABC Server v15 (highly recommended),
