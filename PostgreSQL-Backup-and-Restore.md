@@ -11,7 +11,7 @@ To enable running SQL backups without user interaction you'll need to enter the 
 You can add the cluster dump command as a command to complete before a Syncback profile is run. This is a good way to push all of the legacy data files and the SQL backup file to a backup server.
 
 Put the following command in the "Run Program before option" in the daily profile:
-`C:\ABC Software\ABC Postgresql 12\PostgreSQL\bin\pg_dumpall.exe" --clean --if-exists -U postgres -h localhost -p 4012 -f "C:\ABC Software\Server\SQL Backups\abc_for_backup_server.sql`
+`"C:\ABC Software\ABC Postgresql 12\PostgreSQL\bin\pg_dumpall.exe" --clean --if-exists -U postgres -h localhost -p 4012 -f "C:\ABC Software\Server\SQL Backups\abc_for_backup_server.sql"`
 
 ## How to restore:
 
