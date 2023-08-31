@@ -83,7 +83,7 @@ This can be done while waiting on the Server.Core and PostgreSQL installers.
 
 
 ### Troubleshooting
-If server core does not auto start when Windows starts, or you cannot start the service manually, run the following command in the installation directory. `ABCSoftware.WebServer.exe --Environment=Development --Console`  This will attempt to start WebServer in development mode and will output detailed log/error messages. You can shut it down by pressing `Ctrl+C`
+If server core does not auto start when Windows starts, or you cannot start the service manually, run the following command in the installation directory. `WebServer.exe --Environment=Development --Console`  This will attempt to start WebServer in development mode and will output detailed log/error messages. You can shut it down by pressing `Ctrl+C`
 
 Legacy servers can be managed in the Server Core Settings. Be sure to enter the .fmt file name, as the server core doesn't like bad data. The server.config in each legacy server must have a "webServerUri" key pointing to the server core address and port. If the legacy server has an error obtaining a token check this setting. This address is also used to dispatch reports from Client4, so localhost:5016 will probably not work unless this is a single user system.
 
