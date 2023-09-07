@@ -27,8 +27,11 @@ How to restore.
 ## Backup Server
 1. Install the same version ABC Server Core as the one on the main server.
 2. Use the same password for the postgres user as the one on the main server.
-3. Copy the legacy server files and the cluster dump with Syncback on the main server.
+3. Copy the legacy server files (except server.config and netw.exp) and the cluster dump with Syncback on the main server.
 4. Add a desktop shortcut to the backup server to restore the cluster dump.
+5. The legacy server folder must be the same location it is on the main server.
+6. The server.config needs to have the backup server or localhost for webServerUri.
+7. The server.config and netw.exp files must not be overwritten in the backup process.
 
 ## Deprecated Powershell Script:
 
