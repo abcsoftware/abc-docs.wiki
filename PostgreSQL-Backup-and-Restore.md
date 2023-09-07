@@ -24,6 +24,12 @@ How to restore.
 4. Example: `psql -h localhost -p 4012 -U posgres -f \abcfile\abc_postgresql_backup.sql`
 5. Enter the password if prompted.
 
+## Backup Server
+1. Install the same version ABC Server Core as the one on the main server.
+2. Use the same password for the postgres user as the one on the main server.
+3. Copy the legacy server files and the cluster dump with Syncback on the main server.
+4. Add a desktop shortcut to the backup server to restore the cluster dump.
+
 ## Deprecated Powershell Script:
 
 A Powershell script for backing up the Postgresql database cluster is available. You can create a Windows Scheduled Task to run the script automatically each night.
