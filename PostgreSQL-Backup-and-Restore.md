@@ -6,7 +6,7 @@ To enable running SQL backups without user interaction you'll need to enter the 
 
 `localhost:4012:*:postgres:<password>`
 
-If it still asks for password, verify spelling on postgresql and pgpass.conf. Check for a .txt file extension if you made it with notepad.
+If it still asks for password, verify spelling on postgresql and pgpass.conf. Check for a .txt file extension if you created the file with notepad.
 
 **Cluster Dump Before Backup**
 
