@@ -6,6 +6,8 @@ To enable running SQL backups without user interaction you'll need to enter the 
 
 `localhost:4012:*:postgres:<password>`
 
+If it still asks for password, verify spelling on postgresql and pgpass.conf. Check for a .txt file extension if you made it with notepad.
+
 **Cluster Dump Before Backup**
 
 You can add the cluster dump command as a command to complete before a Syncback profile is run. This is a good way to push all of the legacy data files and the SQL backup file to a backup server.
