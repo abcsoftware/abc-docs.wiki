@@ -1,3 +1,5 @@
+### Creditline is no longer available
+
 ### Installation
 
 [Install the Creditline server](https://c9pg.com/files/?dir=creditline/SETUP/LATEST) and use the Creditline option on the ABC Client installer. To configure the user interface, use the ABC version of [`CLCUI.ini`](./creditline#downloads). Save it to `\911\BIN\` after installing Creditline server.
