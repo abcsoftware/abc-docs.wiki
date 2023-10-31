@@ -1,3 +1,5 @@
+Update 10/31/2023: We haven't used these in quite some time. Research Star Micronics printer add-on SCD222U customer display.
+<br>
 Requires the Bar Code addon package.
 
 Install the COM port driver provided with the pole display. Set to COM1, COM2, COM3 or COM4.
