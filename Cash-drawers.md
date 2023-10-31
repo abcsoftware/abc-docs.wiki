@@ -1,5 +1,5 @@
 We recommend using a cash drawer in conjunction with a receipt printer.<br>
-Recommended model Star Micronics CD-4<br>
+Recommended model (10/31/2023) Star Micronics CD-4<br>
 https://starmicronics.com/product/choice-cash-drawer-cd4/
 <br>
 ### Configuration
