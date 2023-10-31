@@ -1,4 +1,8 @@
 ABC has sophisticated methods for handling bar code input, enabling users to save lots of time.  
+<br>
+Recommended models are Zebra DS2208 for wired and DS2278 for wireless.
+<br>
+https://www.zebra.com/us/en/products/spec-sheets/scanners/general-purpose-scanners/handheld/ds2200-series.html
 
 ### How It Works
 
