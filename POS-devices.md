@@ -2,4 +2,4 @@
 * [Cash drawers](./cash-drawers)
 * [Pole displays](./pole-displays)
 * [Receipt printers](./receipt-printers)
-* [Card Processing] (./credit-card-processing)
+* [Card Processing](./credit-card-processing)
