@@ -87,6 +87,12 @@ If server core does not auto start when Windows starts, or you cannot start the 
 
 Legacy servers can be managed in the Server Core Settings. Be sure to enter the .fmt file name, as the server core doesn't like bad data. The server.config in each legacy server must have a "webServerUri" key pointing to the server core address and port. If the legacy server has an error obtaining a token check this setting. This address is also used to dispatch reports from Client4, so localhost:5016 will probably not work unless this is a single user system.
 
+Test the postgres server performance with pgbench. Open command prompt and navigate to C:\ABC Software\ABC Postgresql 12\PostgreSQL\bin and run this command pgbench -h localhost -p 4012 -U postgres -i(for initialization). Run the same command again but leave off the -i and add -t 10000 to run a test on 10,000 transactions.
+
+
+
+
+
 ### Upgrading from Version 16 prior to 16.7.45
 Version 16.7.45 and later require an updated version of ABC PostgreSQL (12.0.8) which includes PostGIS. This extension enables geographic and spatial storage fields and calculations which are used in geocoding addresses.
 
