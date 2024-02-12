@@ -20,7 +20,7 @@ Once migrating the company to version 17, it will no longer be available in vers
 
 1. Install [ABCSoftware.Server.Core](https://www.abcsoftware.us/tools/installers/servers/version17).
     - This will import the database connection information from version 16.
-1. [Configure SSL Certificate for *every* company in ABC.](./Using-SSL-Certificates-in-Server-Core.md)
+1. [Configure SSL Certificate for *every* company in ABC.](./Using-SSL-Certificates-in-Server-Core)
 1. Open a browser to `https://domain.of.primary.company:5017`. Notice that the url is `https` and the port is `5017`.
 2. The users from version 16 are automatically imported, log in with a user that has the system admin role.
 3. Navigate to Configuration > Companies and click the "Show previous version companies" button at the bottom of the screen.
