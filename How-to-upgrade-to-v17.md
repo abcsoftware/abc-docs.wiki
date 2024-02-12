@@ -13,7 +13,7 @@ Version 17 provides:
 
 Version 16 can still be running as you migrate companies, but the legacy server **must be stopped**.
 
-This migration process only works when version 17 is running on the same instance for PostgreSQL as version 16. If
+This migration process only works when version 17 is running on the same instance of PostgreSQL Server as version 16. If
 installing version 17 on a separate database instance, doing a backup/restore of the company db is required.
 
 Once migrating the company to version 17, it will no longer be available in version 16.
