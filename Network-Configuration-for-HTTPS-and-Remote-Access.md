@@ -13,5 +13,5 @@ Your DNS server can be configured to provide the local internal address of your 
 ### Router Loopback
 Your router can allow access to the WAN address by looping it back to the port forwarding. This is generally not enabled by default. Specifics vary by the brand of the router.
 ## ABC Configuration
-When the above configuration steps are in place we can proceed with configuring ABC. The page on 
+When the above configuration steps are in place we can proceed with configuring ABC. The page on ./Using-SSL-Certificates-in-Server-Core may be helpful.
 
