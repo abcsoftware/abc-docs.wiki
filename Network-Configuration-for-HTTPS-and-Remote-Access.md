@@ -1,7 +1,7 @@
 You'll need to know a few things about your network configuration, including your router login credentials, your WAN address, and whether or not you already have a DNS name pointing to your WAN address. If these terms or information are unclear to you, enlist the help of your IT support people to do the configuration.
 
 ## DNS name
-If you have a static IP address and a domain name, you can add an A record to the domain registration data to point the DNS name to your WAN address. We suggest using the sub-domain "remote" for remote access to your server. For example, remote.companyname.com.
+If you have a static IP address and a domain name, you can add an A record to the domain registration data to point the DNS name to your WAN address. We suggest using the sub-domain "abc" for access to your ABC server. For example, abc.companyname.com.
 If you can't get a static IP address from your internet provider you'll need to register a domain name from a dynamic domain service, such as https://www.noip.com/remote-access.
 Test this step by pinging the DNS name and verifying the IP address is your WAN address.
 ## Port Forwarding
