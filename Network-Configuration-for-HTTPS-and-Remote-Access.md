@@ -1,4 +1,4 @@
-You'll need to know a few things about your network configuration, including your router login credentials, your WAN address, and whether or not you already have a DNS name pointing to your WAN address. If these terms or information are unclear to you, you'll need to get your IT support people to do the configuration.
+You'll need to know a few things about your network configuration, including your router login credentials, your WAN address, and whether or not you already have a DNS name pointing to your WAN address. If these terms or information are unclear to you, enlist the help of your IT support people to do the configuration.
 
 ## DNS name
 If you have a static IP address and a domain name, you can add an A record to the domain registration data to point the DNS name to your WAN address. We suggest using the sub-domain "remote" for remote access to your server. For example, remote.companyname.com.
