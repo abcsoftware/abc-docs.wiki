@@ -6,6 +6,8 @@ If you can't get a static IP address from your internet provider you'll need to 
 Test this step by pinging the DNS name and verifying the IP address is your WAN address.
 ## Port Forwarding
 Login to your router and forward the necessary ports to your ABC Server computer. For ABC Client4 access from outside, UDP port 3996 is the standard port. ABC Server Core, including the reports dispatched from Client4, uses the standard HTTPS TCP port 443. For auto-updating certificates through Let's Encrypt, you'll also need to forward the standard HTTP TCP port 80.
+## Firewall
+Ensure that the above forwarded ports are allowed past any firewalls protecting the server computer.
 ## Internal Access to the Server
 You'll need to be able to access the server from your local network computers at the same DNS name as used for remote access. This can be done in two different ways.
 ### Split DNS
