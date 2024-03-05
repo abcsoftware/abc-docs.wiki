@@ -34,3 +34,10 @@ Once migrating the company to version 17, it will no longer be available in vers
     - Run database migrations for the company.
     - The "Public URL" must be unique for each company. The url should be the full domain and port 
     (example: https://domain.of.primary.company:5017`) 
+## Fixing the search_path
+We've seen some issues with the tables, such as bank_statements, in the new core schema not being found in version 17. To fix this in the field:
+1. Open a command prompt in `C:\ABC Software\ABC Postgresql 12\PostgreSQL\bin`.
+2. Connect to the database with `psql -h hostname -p 4012 -U postgres -d "<database name>"`
+3. Show the current path `SHOW search_path;`
+4. Set the new path with `SET search_path = "$user", public, core;`
+5. Close the command prompt window.
