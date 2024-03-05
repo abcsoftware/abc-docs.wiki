@@ -1,3 +1,4 @@
+For activating brand new devices, see [IngenicoTetraSetup.pdf](https://c9pg.com/docs/PaymentDevices/Ingenico/Tetra/IngenicoTetraSetup.pdf)
 * During boot, on the copyright page, check the RBA (Retail Base App) version, should be 20 or higher. On August 28, 2018, we had 21.0.2.
 * After this page, the 'Connected' banner should appear for a few seconds.
 * Then 'This Lane Closed' appears on the screen.
