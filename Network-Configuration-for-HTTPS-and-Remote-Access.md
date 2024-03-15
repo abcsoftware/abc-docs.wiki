@@ -3,7 +3,8 @@ You'll need to know a few things about your network configuration, including you
 ## DNS name
 If you have a static IP address and a domain name, you can add an A record to the domain registration data to point the DNS name to your WAN address. We suggest using the sub-domain "abc" for access to your ABC server—for example, abc.companyname.com.
 If you can't get a static IP address from your internet provider you'll need to register a domain name from a dynamic domain service, such as https://www.noip.com/remote-access.
-Test this step by pinging the DNS name and verifying the IP address is your WAN address.
+Test this step by pinging the DNS name and verifying the IP address is your WAN address.<p>
+Additional companies can be sub-domains using CNAME records pointing to the A record domain.
 ## Port Forwarding
 Login to your router and forward the necessary ports to your ABC Server computer. For ABC Client4 access from outside, UDP port 3996 is the standard port. ABC Server Core, including the reports dispatched from Client4, uses the standard HTTPS TCP port 443. For auto-updating certificates through Let's Encrypt, you'll also need to forward the standard HTTP TCP port 80.
 ## Firewall
