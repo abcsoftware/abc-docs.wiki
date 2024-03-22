@@ -1,3 +1,14 @@
+#Using Caddy - 16.7.154 and newer
+1. Forward ports 80 and 443 in your router to the ABC Server.
+1. Implement a domain name for the WAN address. An example is abc."businessname".com.  The same name needs to work for internal access to the ABC Server.
+1. Browse to the C:\ABC Software\Server Core 16\caddy folder.
+1. Run the createservice.bat as an administrator. Then open the caddy service in service and check the properties to make sure it is running in this same folder. If it is running in another folder you can edit the createservice.bat file to create the service in this folder.
+1. Copy the caddyfile_template and rename the copy as just caddyfile(no .txt after it). 
+1. Open the caddyfile and change the abc.companyname.com to your domain name. Save and close the file. 
+1. Restart the caddy service.
+1. Edit the legacy server(s) to use the https and domain name for the Web Server URI.
+
+
 # Using [Let's Encrypt](https://letsencrypt.org/) - Not Applicable Anymore
 Let's Encrypt is a nonprofit Certificate Authority providing TLS certificates to millions of websites for free. Server.Core supports auto configuring and renewing SSL certificates from Let's Encrypt. To enable this:
 1. Forward ports 80 and 443 in your router to the ABC Server.
