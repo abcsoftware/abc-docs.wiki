@@ -1,4 +1,4 @@
-# Using [Let's Encrypt](https://letsencrypt.org/)
+# Using [Let's Encrypt](https://letsencrypt.org/) - Not Applicable Anymore
 Let's Encrypt is a nonprofit Certificate Authority providing TLS certificates to millions of websites for free. Server.Core supports auto configuring and renewing SSL certificates from Let's Encrypt. To enable this:
 1. Forward ports 80 and 443 in your router to the ABC Server.
 1. Implement a domain name for the WAN address. An example is abc."businessname".com.  The same name needs to work for internal access to the ABC Server.
