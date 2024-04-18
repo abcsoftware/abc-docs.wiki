@@ -1,6 +1,6 @@
 The ABC native database uses a tree directory structure. The standard installation uses `master.dat` as a directory of company data files. The master directory is at offset 0 in the `master.dat` file. The company data files use names like `01comp.dat`, `02comp.dat`, etc. There is a master directory at offset 0 in each company file to direct file tables to different data files. The directory of data blocks starts at offset 1 and is normally 25 blocks long. Use at least `14.08` to edit the master directories.
 
-### Converting a single-file system to a multiple-file system
+### Converting a single-file system to a multiple-file system V15 and prior
 
 1. Pack the data using the `\` screen. Set the backup device to the destination file. `CS 42,1,32768,32768,25` is the usual command.
 2. Run `8-13` on the packed data to determine the highest block used. Also check the number of records.
