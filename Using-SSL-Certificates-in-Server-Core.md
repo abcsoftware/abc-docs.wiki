@@ -4,7 +4,8 @@
 1. Browse to the C:\ABC Software\Server Core 16\caddy folder.
 1. Run the createservice.bat as an administrator. Then open the caddy service in service and check the properties to make sure it is running in this same folder. If it is running in another folder you can edit the createservice.bat file to create the service in this folder.
 1. Copy the caddyfile_template and rename the copy as just caddyfile(no .txt after it). 
-1. Open the caddyfile and change the abc.companyname.com to your domain name. Save and close the file. 
+1. Open the caddyfile and change the abc.companyname.com to your domain name. Save and close the file.
+1. Create a rule in the firewall allowing caddy.exe to run.  
 1. Restart the caddy service.
 1. Edit the legacy server(s) to use the https and domain name for the Web Server URI.
 
