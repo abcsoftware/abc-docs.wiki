@@ -20,6 +20,31 @@ You can visit https://localhost/_debug/caddy on the server for various debugging
 1. Copy the `caddy\pki\authorities\local\root.crt` to each client machine and double click it to import it into User (or local machine) > Trusted Root Certification Authorities.
     - You can also download the root certificate from the `_debug/caddy`. You will have to first bypass the security warning to be able to access the page. After trusting the certificate, browsers seem to cache stuff and it won't show trusted right away, a hard refresh, restart the browser or passage of time may be necessary.
 
+## Full Caddy Configuration in `appconfig.json`
+```
+  "Caddy": {
+    "Debug": false,
+    "Enabled": true,
+    "Public": false,
+    "Email": "",
+    "Server": {
+      "Port": 5017,
+      "Host": "localhost"
+    },
+    "Import": "Caddyfile_custom"
+  },
+```
+A server restart is ***NOT*** required after saving changes to the `appconfig.json`.
+
+- `Debug` will enable Caddy's debug logging. Can be useful for figuring out why certificates are issued, etc.
+- `Enabled` can be set to false if we aren't using Caddy at all. An example of this may be when a different reverse proxy is taking care of SSL.
+- `Public` controls if Caddy uses self signed certificates or gets certificates from a trusted certificate authority.
+- `Email` is the LetsEncrypt account that the certificate is for.
+- `Server` settings are primarily useful for development.
+- `Import` will add an import line to the auto-generated caddy file. The value is either the full path to the file or the name of the file in the caddy directory. If this is not a valid Caddyfile, caddy will not start. The use case for this would be if we wanted to use the ABC Caddy instance to reverse proxy to another service in addition to ABC.
+
+***
+
 # Version 16
 ## Using Caddy - 16.7.154 and newer
 1. Forward ports 80 and 443 in your router to the ABC Server.
@@ -72,7 +97,9 @@ Let's Encrypt is a nonprofit Certificate Authority providing TLS certificates to
 1. Enable the https endpoint in the `Kestrel` section. (as shown in the file snippet below)
 1. Edit the legacy server(s) to use the https and domain name for the Web Server URI.
 1. Restart the Server.Core service.
-# appconfig.json
+
+
+## appconfig.json
 ```
 {
   "ConnectionStrings": { 
