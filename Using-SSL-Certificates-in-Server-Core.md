@@ -56,6 +56,7 @@ A server restart is ***NOT*** required after saving changes to the `appconfig.js
 1. Create a rule in the firewall allowing caddy.exe to run.  
 1. Restart the caddy service.
 1. Edit the legacy server(s) to use the https and domain name for the Web Server URI.
+1. If port 80 or port 443 is being used by another program use this command line to find which program it is: netstat -aon|findstr "80"
 
 
 
