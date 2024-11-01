@@ -1,4 +1,4 @@
-# PDF Creator
+# PDFCreator
 
 PDF Creator is a free PDF printer with an API that allowed access for PDF functionality in ABC.
 
@@ -17,11 +17,11 @@ We removed it in later versions of ABC Client 4 installers because it is blocked
 5. Under `Actions` remove any actions listed so there are none.
 6. In `ABC Client Settings > Printer Settings > PDF Printer`, select the PDF Creator printer.
 
-### OneDrive
+### Issue With OneDrive and PDFCreator
 
 We've had an issue with ABC not being able to read the new PDF when folder redirection was used. The user's documents were in their OneDrive folder. I had selected the path through Documents. PDF Creator did everything correctly but ABC couldn't read it. I did some more digging and found out it was nested inside OneDrive. I selected the path through OneDrive, and added the whole file path in the EmailFaxPDF settings and everything worked as it should.
 
-# Alternatives
+# Alternatives to PDFCreator
 
 Other PDF printers can be used in ABC. To work with ABC, a PDF printer needs to automatically name the PDF to the document name, save it to a specified folder without prompting the user, and not open it.
 
