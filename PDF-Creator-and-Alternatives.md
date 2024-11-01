@@ -2,13 +2,13 @@
 
 PDF Creator is a free PDF printer with an API that allowed access for PDF functionality in ABC.
 
-### Using PDFCreator 1.7.3 (old version)
+## Using PDFCreator 1.7.3 (old version)
 
 In the past PDFCreator 1.7.3 was included with ABC Client 4 installers. Version 14 auto-configures it for PDF creation when present. Version 15 auto-configures it for both PDF creation and emailing.
 
 We removed it in later versions of ABC Client 4 installers because it is blocked by most antivirus software, as it includes bundled adware. It was possible to still install it manually by turning off antivirus software temporarily or excluding a folder from AV scans, and unchecking any adware options. However, we recommend using a current version of PDF Creator and manually configuring it to work with ABC.
 
-### Using PDFCreator (current version)
+## Using PDFCreator (current version)
 
 1. In `ABC Client Settings > Advanced Setup Options`, uncheck "Auto Configure PDF Creator."
 2. Download and install [PDFCreator](https://www.pdfforge.org/pdfcreator). It comes bundled with PDF Architect, but you may skip installing it: Click the gear for Advanced Settings and uncheck PDF Architect, and then click "Skip" if prompted again. You can also "Decline" other prompts for extra software.
@@ -16,6 +16,8 @@ We removed it in later versions of ABC Client 4 installers because it is blocked
 4. In `Save` settings, select "Automatic" save, Filename `<Title>`, Target Directory `<MyDocuments>\My ABC Files\PDFs`, Behavior for existing file "Overwrite files"; check "Skip send actions that fail".
 5. Under `Actions` remove any actions listed so there are none.
 6. In `ABC Client Settings > Printer Settings > PDF Printer`, select the PDF Creator printer.
+
+### OneDrive
 
 We've had an issue with ABC not being able to read the new PDF when folder redirection was used. The user's documents were in their OneDrive folder. I had selected the path through Documents. PDF Creator did everything correctly but ABC couldn't read it. I did some more digging and found out it was nested inside OneDrive. I selected the path through OneDrive, and added the whole file path in the EmailFaxPDF settings and everything worked as it should.
 
