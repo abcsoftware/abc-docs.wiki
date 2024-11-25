@@ -1,5 +1,6 @@
 # Version 17
 You can visit https://localhost/_debug/caddy on the server for various debugging information about Caddy.
+
 Here is a site that can be used to check the status of a port.  https://www.yougetsignal.com/tools/open-ports/
 
 ## Publicly Accessible
@@ -92,7 +93,7 @@ A server restart is ***NOT*** required after saving changes to the `appconfig.js
 
 ## Using [Let's Encrypt](https://letsencrypt.org/) - Not Applicable Anymore
 Let's Encrypt is a nonprofit Certificate Authority providing TLS certificates to millions of websites for free. Server.Core supports auto configuring and renewing SSL certificates from Let's Encrypt. To enable this:
-1. Forward ports 80 and 443 in your router to the ABC Server.
+1. Forward ports 80 and 443 in your router to the ABC Server. Here is a site that can be used to check the status of a port.  https://www.yougetsignal.com/tools/open-ports/
 1. Implement a domain name for the WAN address. An example is abc."businessname".com.  The same name needs to work for internal access to the ABC Server.
 1. Copy the `LettuceEncrypt` section of the `appsettings.json` file into `appconfig.json` and add your DNS name to the `DomainNames` array.
 1. Add email address. (as shown in the file snippet below)
