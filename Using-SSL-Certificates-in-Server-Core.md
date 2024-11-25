@@ -1,5 +1,6 @@
 # Version 17
 You can visit https://localhost/_debug/caddy on the server for various debugging information about Caddy.
+Here is a site that can be used to check the status of a port.  https://www.yougetsignal.com/tools/open-ports/
 
 ## Publicly Accessible
 1. Forward ports 80 and 443 in your router to the ABC Server.
