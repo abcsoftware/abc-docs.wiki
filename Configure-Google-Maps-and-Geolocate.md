@@ -16,6 +16,7 @@ It is recommended to restrict what functionalities are enabled on the API key, e
 2. Click on the relevant key used in ABC.
 3. Under "API Restrictions" select only "Geocoding API" and "Maps Javascript API". All other items can be de-selected.
 4. If "Geocoding API" does not appear in the list, [enable it](https://console.cloud.google.com/apis/library/geocoding-backend.googleapis.com?invt=AbtQiQ).
+5. If "Maps Javascript API" doesn't appear in the list, [enable it](https://console.cloud.google.com/apis/library/maps-backend.googleapis.com?invt=AbtQiQ).
 
 # Solving Errors
 
