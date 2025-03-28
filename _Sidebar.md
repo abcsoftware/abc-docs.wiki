@@ -32,4 +32,4 @@
 - [Configure one-click email](./configure-one-click-email)
 - [PDF Creator and Alternatives](./pdf-creator-and-alternatives)
 - [Client 5 setup](./client-5-setup)
-- [Configure Google Maps for Geocoding](./Configure-Google-Maps-and-Geolocate.md)
+- [Configure Google Maps for Geocoding](./Configure-Google-Maps-and-Geolocate)
