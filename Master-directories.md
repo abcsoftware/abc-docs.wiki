@@ -17,9 +17,9 @@ Some ready-made files are available below. You may need to use Internet Explorer
 
 ### Downloads
 ## Version 16
-* [Companies.dat](https://www.abcsoftware.us/downloads/dat/Companies.dat) (Master directory for 3 companies)
-* [Companies10.dat](https://www.abcsoftware.us/downloads/dat/Companies10.dat) (Master directory for 10 companies)
-* [Company004.dat](https://www.abcsoftware.us/downloads/dat/Company004.dat) (Rename for any company number in v16)
+* [Companies.dat](https://www.abcsoftware.us/downloads/dat16/Companies.dat) (Master directory for 3 companies)
+* [Companies10.dat](https://www.abcsoftware.us/downloads/dat16/Companies10.dat) (Master directory for 10 companies)
+* [Company004.dat](https://www.abcsoftware.us/downloads/dat16/Company004.dat) (Rename for any company number in v16)
 
 ## Version 15
 * [master.dat](https://www.abcsoftware.us/downloads/dat/master.dat) (Master directory for 3 companies with demo data as company 2)
