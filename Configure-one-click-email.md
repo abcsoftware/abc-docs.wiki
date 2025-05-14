@@ -28,3 +28,4 @@ On Office365 accounts, you can [generate an app password](https://support.office
 We have been having trouble with 2FA working with Office 365. Smtp2Go has been working as an alternative. 
 
 Gmail has a [similar option.](https://support.google.com/accounts/answer/185833?hl=en)
+Here is a link to set an app password on a gmail account: https://support.google.com/mail/thread/266759340/trying-to-create-an-app-password-to-use-gmail-from-my-android-app?hl=en
