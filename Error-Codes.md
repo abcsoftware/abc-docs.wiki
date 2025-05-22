@@ -1,3 +1,12 @@
+## Summary
+Error |  Description
+-----|---------------
+1- 99 | cram Error number 1-99 Documented in global 45
+101-126 | Single letter codes A to Z
+128-207 | Net Bios Error codes 256 to 335
+253 | Needs to Be validated
+254 | Net Bios (NetBeui,TCP) not set up
+
 ## ABC Application Manager error codes
 #### These errors happen only when starting ABC.
 
@@ -27,7 +36,7 @@ AAAAAAAAAAAA | Network drivers not loaded |  When running on a network, ABC comm
 
 ## Procedural code Errors
 #### These happen when starting or running ABC.
- 
+
 Error| Number | Description        |        Problems/Solutions
 ---|---|---------------------|-----------------------------------------------------------------------------------------------------
 AB |  1 | Disk error                      |   Generally caused by hard drive problems.  May mean replacing hard drive.  See also AG
@@ -79,14 +88,6 @@ Aw | 54 | Device missing in disk map      |   This error means a necesary "Disk"
   . | 55 |
   . | 56 |  To many Master Directory Files (9530)
 
-
-Error Level if Program Aborts
-  1- 99 cram Error number 1-99 Documented in global 45
-101-126 Single letter codes A to Z
-128-207 Net Bios Error codes 256 to 335
-
-    253 Needs to Be validated
-    254 Net Bios (NetBeui,TCP) not set up
 
 
 
