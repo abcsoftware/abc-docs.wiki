@@ -28,56 +28,56 @@ AAAAAAAAAAAA | Network drivers not loaded |  When running on a network, ABC comm
 ## Procedural code Errors
 #### These happen when starting or running ABC.
  
-Error | Description        |        Problems/Solutions
-------|---------------------|-----------------------------------------------------------------------------------------------------
-AB  1 | Disk error                      |   Generally caused by hard drive problems.  May mean replacing hard drive.  See also AG
-AC  2 | Directory block is full         |   You may need to allocate more data blocks.  This requires packing the data.
-AD  3 | Out of memory
-AE  4 | Record is too long              |   The record you are working with is too big for ABC. Verify 813 reports 42 Sectors/Blk
-AF  5 | Allocated data file is full     |   Allocate more space to file with WUTLCHGDIR if you KNOW what your doing!!!
-AG  6 | Disk Error (on write-read)      |   Data file is not readable, read only, or its in use by a second copy of ABC or a net user
-AH  7 | Function Call Error             |   Generally the result of a program bug.
-AI  8 | Type Mismatch Error             |   Generally the result of a program bug.
-AJ  9 | No File Open
-AK 10 | Device not responding           |   Mostly seen when trying to print to a printer that is turned off or off-line.
-AL 11 | Printer in use                  |   The given terminal prematurely aborted a print job.  Have them print something first.
-AM 12 | Compile Error                   |   An invalid program string was used w Ctrl-K or Ctrl-C on Ctrl-C pressed inadvertently
-AN 13 | Floppy disk error
-AO 14 | Compile Error in                |   An invalid program string was used w Ctrl-K or Ctrl-C on Ctrl-C pressed inadvertantly
-AP 15 | Long String Error               |   A program problem is trying to put too many characters into on field or variable.
-AQ 16 | Record too long for data block  |   On old programs may mean an upgrade to a larger block format is needed.
-AR 17 | 
-AS 18 | 
-AT 19 | 
-AU 20 | 
-AV 21 | 
-AW 22 | 
-AX 23 | 
-AY 24 | 
-Aa 32 | Net Request Timeout             |   This error is only seen on network installations of ABC
-Ab 33 | Net Retry Error                 |   This error is only seen on network installations of ABC
-Ac 34 | Net Send Timeout                |   This error is only seen on network installations of ABC
-Ad 35 | RS Retry Error                  |   This error usually relates to modems. Was communicating but too many retries
-Ae 36 | RS Request Timeout              |   This error usually relates to modems. Cannot communicate with remote computer
-Af 37 | Network Printer Timeout
-Ag 38 | Disk Read Error
-Ah 39 | Disk Write Error
-Ai 40 | Out of Scat Memory              |   Too big a sort on a report.  System may need more RAM or you can limit your ranges
-Aj 41 | Out of Cram Memory
-Ak 42 | Timeout Error
-Al 43 | Overflow Error                  |   The system tried to put too big a # in a field.  Often results from one-sided activity
-Am 44 | Port# ? Overflowed
-An 45 | I/O Stop Table 'IOSTOPTBL' Overflowed |
-Ao 46 | Invalid indirect address |
-Aq 48 | Fax error |
-Ar 49 | Capture timeout |
-As 50 | File character does not exist |
-At 51 | Incomplete code on Begin Track |    This data file is too old for this ABC.EXE file.  Fix data file with a recent 813. Also! Seemingly supercedes error 6.  Happens in V8 when a wrong offset is specified!
-Au 52 | Bad input screen |
-Av 53 | Not enough disk buffers         |   This error can be a result of a master directory accessing an invalid directory. Also seen do to trying to come into a file with a block size mismatch
-Aw 54 | Device missing in disk map      |   This error means a necesary "Disk" line is missing in the parameters file. Also check for lowercase letters in the device line.
-55 |
-56 | To many Master Directory Files (9530)
+Error| Number | Description        |        Problems/Solutions
+---|---|---------------------|-----------------------------------------------------------------------------------------------------
+AB |  1 | Disk error                      |   Generally caused by hard drive problems.  May mean replacing hard drive.  See also AG
+AC |  2 | Directory block is full         |   You may need to allocate more data blocks.  This requires packing the data.
+AD |  3 | Out of memory
+AE |  4 | Record is too long              |   The record you are working with is too big for ABC. Verify 813 reports 42 Sectors/Blk
+AF |  5 | Allocated data file is full     |   Allocate more space to file with WUTLCHGDIR if you KNOW what your doing!!!
+AG |  6 | Disk Error (on write-read)      |   Data file is not readable, read only, or its in use by a second copy of ABC or a net user
+AH |  7 | Function Call Error             |   Generally the result of a program bug.
+AI |  8 | Type Mismatch Error             |   Generally the result of a program bug.
+AJ |  9 | No File Open
+AK | 10 | Device not responding           |   Mostly seen when trying to print to a printer that is turned off or off-line.
+AL | 11 | Printer in use                  |   The given terminal prematurely aborted a print job.  Have them print something first.
+AM | 12 | Compile Error                   |   An invalid program string was used w Ctrl-K or Ctrl-C on Ctrl-C pressed inadvertently
+AN | 13 | Floppy disk error
+AO | 14 | Compile Error in                |   An invalid program string was used w Ctrl-K or Ctrl-C on Ctrl-C pressed inadvertantly
+AP | 15 | Long String Error               |   A program problem is trying to put too many characters into on field or variable.
+AQ | 16 | Record too long for data block  |   On old programs may mean an upgrade to a larger block format is needed.
+AR | 17 | 
+AS | 18 | 
+AT | 19 | 
+AU | 20 | 
+AV | 21 | 
+AW | 22 | 
+AX | 23 | 
+AY | 24 | 
+Aa | 32 | Net Request Timeout             |   This error is only seen on network installations of ABC
+Ab | 33 | Net Retry Error                 |   This error is only seen on network installations of ABC
+Ac | 34 | Net Send Timeout                |   This error is only seen on network installations of ABC
+Ad | 35 | RS Retry Error                  |   This error usually relates to modems. Was communicating but too many retries
+Ae | 36 | RS Request Timeout              |   This error usually relates to modems. Cannot communicate with remote computer
+Af | 37 | Network Printer Timeout
+Ag | 38 | Disk Read Error
+Ah | 39 | Disk Write Error
+Ai | 40 | Out of Scat Memory              |   Too big a sort on a report.  System may need more RAM or you can limit your ranges
+Aj | 41 | Out of Cram Memory
+Ak | 42 | Timeout Error
+Al | 43 | Overflow Error                  |   The system tried to put too big a # in a field.  Often results from one-sided activity
+Am | 44 | Port# ? Overflowed
+An | 45 | I/O Stop Table 'IOSTOPTBL' Overflowed |
+Ao | 46 | Invalid indirect address |
+Aq | 48 | Fax error |
+Ar | 49 | Capture timeout |
+As | 50 | File character does not exist |
+At | 51 | Incomplete code on Begin Track |    This data file is too old for this ABC.EXE file.  Fix data file with a recent 813. Also! Seemingly supercedes error 6.  Happens in V8 when a wrong offset is specified!
+Au | 52 | Bad input screen |
+Av | 53 | Not enough disk buffers         |   This error can be a result of a master directory accessing an invalid directory. Also seen do to trying to come into a file with a block size mismatch
+Aw | 54 | Device missing in disk map      |   This error means a necesary "Disk" line is missing in the parameters file. Also check for lowercase letters in the device line.
+  . | 55 |
+  . | 56 |  To many Master Directory Files (9530)
 
 
 Error Level if Program Aborts
