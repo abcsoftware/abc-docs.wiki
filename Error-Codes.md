@@ -52,7 +52,7 @@ AK | 10 | Device not responding           |   Mostly seen when trying to print t
 AL | 11 | Printer in use                  |   The given terminal prematurely aborted a print job.  Have them print something first.
 AM | 12 | Compile Error                   |   An invalid program string was used w Ctrl-K or Ctrl-C on Ctrl-C pressed inadvertently
 AN | 13 | Floppy disk error
-AO | 14 | Compile Error in                |   An invalid program string was used w Ctrl-K or Ctrl-C on Ctrl-C pressed inadvertantly
+AO | 14 | Compile Error in                |   An invalid program string was used w Ctrl-K or Ctrl-C on Ctrl-C pressed inadvertently
 AP | 15 | Long String Error               |   A program problem is trying to put too many characters into on field or variable.
 AQ | 16 | Record too long for data block  |   On old programs may mean an upgrade to a larger block format is needed.
 AR | 17 | 
@@ -81,10 +81,10 @@ Ao | 46 | Invalid indirect address |
 Aq | 48 | Fax error |
 Ar | 49 | Capture timeout |
 As | 50 | File character does not exist |
-At | 51 | Incomplete code on Begin Track |    This data file is too old for this ABC.EXE file.  Fix data file with a recent 813. Also! Seemingly supercedes error 6.  Happens in V8 when a wrong offset is specified!
+At | 51 | Incomplete code on Begin Track |    This data file is too old for this ABC.EXE file.  Fix data file with a recent 813. Also! Seemingly supersedes error 6.  Happens in V8 when a wrong offset is specified!
 Au | 52 | Bad input screen |
 Av | 53 | Not enough disk buffers         |   This error can be a result of a master directory accessing an invalid directory. Also seen do to trying to come into a file with a block size mismatch
-Aw | 54 | Device missing in disk map      |   This error means a necesary "Disk" line is missing in the parameters file. Also check for lowercase letters in the device line.
+Aw | 54 | Device missing in disk map      |   This error means a necessary "Disk" line is missing in the parameters file. Also check for lowercase letters in the device line.
   . | 55 |
   . | 56 |  To many Master Directory Files (9530)
 
@@ -107,7 +107,7 @@ DOS | Win | NetBIOS | Error                       |  Problems/Solutions Spelled 
 273 | 785 | BR | Local session table is full
 274 | 786 | BS | Session open was rejected, no LISTEN is outstanding on remote computer | The network computer you are trying to access doesn't exist or isn't working properly. This can usually be resolved by restarting the computer you are trying to access.
 275 | 787 | BT | Illegal name number
-276 | 788 | BU | Cannot find name called or there is no answer | Your computer made a request to another computer & can't find it on the network. Often occurs because of a bad cable or other improper connection to the netwrk. Also can occur when diskmapping is not set for this device.  813 will report.
+276 | 788 | BU | Cannot find name called or there is no answer | Your computer made a request to another computer & can't find it on the network. Often occurs because of a bad cable or other improper connection to the network. Also can occur when disk mapping is not set for this device.  813 will report.
 277 | 789 | BV | Name not found in local table    | User 41 is not a valid user #.  Expect this error if setting up a user 41.
 278 | 790 | BW | Name is in use elsewhere         | Some other terminal on the network is using the user# this system is set up for.
 279 | 791 | BX | Name deleted with no commands outstanding for that name
