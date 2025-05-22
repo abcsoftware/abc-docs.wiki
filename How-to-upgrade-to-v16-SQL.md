@@ -59,6 +59,7 @@ This can be done while waiting on the Server.Core and PostgreSQL installers.
 1. If you need to rerun the process because of errors, in Server Core delete the company and its database, and go back to rerun 7-10.
 1. Start the v16 legacy server. In the startup (*) screen, use Ctrl+R gosub82 to import legacy data. Verify number of records imported matches report 7-10. If the company number changed because you rearranged or dropped some, you'll need to rename the Company00x folder to the new number for this step.
 1. Run custom utility, if any, to move saved custom fields from W file into SQL data model.
+1. Import Help16.742 file for each company.
 1. If multiple companies, for each company use Alt+C to select the company, and repeat the legacy data import.
 1. If there are custom tables to import into SQL(this only applies to SQL, if custom stays in CRAM see below,
     - Stop the legacy server running in Server.Core.
