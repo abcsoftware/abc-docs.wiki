@@ -89,6 +89,37 @@ Aw | 54 | Device missing in disk map      |   This error means a necesary "Disk"
   . | 56 |  To many Master Directory Files (9530)
 
 
+## NetBIOS Errors
+
+DOS | Win | NetBIOS | Error                       |  Problems/Solutions Spelled Out
+----|-----|----|----------------------------------|-----------------------------------------------------------------------------------
+257 | 769 | BB | Invalid buffer length
+259 | 771 | BD | Illegal command code
+261 | 773 | BF | Command time-out has expired     | The network computer you are trying to access doesn't exist or isn't working properly
+262 | 774 | BG | Message received was partial     | receive buffer is too small
+264 | 776 | BI | Session number is not active
+265 | 775 | BJ | Not enough space available in adapter for session
+266 | 778 | BK | Session is closed
+267 | 779 | BL | Command was cancelled
+269 | 781 | BN | Duplicate name in local table    | Generally means nothing more than this system has crashed & needs to be rebooted.
+270 | 782 | BO | Local name table is full
+271 | 783 | BP | Name to be deleted is active
+273 | 785 | BR | Local session table is full
+274 | 786 | BS | Session open was rejected, no LISTEN is outstanding on remote computer | The network computer you are trying to access doesn't exist or isn't working properly. This can usually be resolved by restarting the computer you are trying to access.
+275 | 787 | BT | Illegal name number
+276 | 788 | BU | Cannot find name called or there is no answer | Your computer made a request to another computer & can't find it on the network. Often occurs because of a bad cable or other improper connection to the netwrk. Also can occur when diskmapping is not set for this device.  813 will report.
+277 | 789 | BV | Name not found in local table    | User 41 is not a valid user #.  Expect this error if setting up a user 41.
+278 | 790 | BW | Name is in use elsewhere         | Some other terminal on the network is using the user# this system is set up for.
+279 | 791 | BX | Name deleted with no commands outstanding for that name
+280 | 792 | BY | Session ended abnormally
+281 | 793 | BZ | NETBIOS has detected two or more identical names in use
+282 | 794 | B[ | Incompatible packet protocol
+289 | 801 | Bb | Interface is busy
+290 | 802 | Bc | Too many commands outstanding    | In Win 95 or Win 3.1 you may need to add the command NetHeapSize to system.ini
+291 | 803 | Bd | Bad # in NCB_LANA_NUM field      | NETBEUI is not the default protocol. In Win95 edit advanced properties on NETBEUI. or... Esp on Windows XP, use findadap to set ABC to the active protocol
+292 | 804 | Be | Command was completed before cancel request or never exist
+294 | 806 | Bg | Command is illegal to cancel
+320-335 | 832-847 | | Undeterminable network error
 
 
 ## System Error Codes
