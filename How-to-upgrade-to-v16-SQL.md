@@ -91,7 +91,9 @@ Legacy servers can be managed in the Server Core Settings. Be sure to enter the 
 Test the postgres server performance with pgbench. Open command prompt and navigate to C:\ABC Software\ABC Postgresql 12\PostgreSQL\bin and run this command pgbench -h localhost -p 4012 -U postgres -i(for initialization). Run the same command again but leave off the -i and add -t 10000 to run a test on 10,000 transactions.
 
 Here is a snapshot of some recommended modifications to the postgres.conf file
-![image](https://github.com/user-attachments/assets/3c3b745c-8e67-4f4e-beda-0b76e36f01d6)
+	
+![Screenshot 2025-07-08 151054](https://github.com/user-attachments/assets/ae9c969b-e494-4ced-8379-f8189cd8c2c6)
+
 
 
 
