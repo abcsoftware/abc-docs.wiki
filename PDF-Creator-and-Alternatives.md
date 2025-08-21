@@ -25,9 +25,21 @@ We've had an issue with ABC not being able to read the new PDF when folder redir
 
 Other PDF printers can be used in ABC. To work with ABC, a PDF printer needs to automatically name the PDF to the document name, save it to a specified folder without prompting the user, and not open it.
 
+## Bullzip PDF Printer
+
+### Using Bullzip PDF Printer
+
+1. Download and install [Bullzip](https://www.bullzip.com/products/pdf/download.php).
+2. In `ABC Client Settings > Advanced Setup Options`, uncheck "Auto Configure PDF Creator."
+3. In `ABC Client Settings > Printer Settings > PDF Printer`, select the Bullzip PDF printer.
+4. Under your `Documents` folder, create folders for `My ABC Files\PDFs`.
+5. In Bullzip, click `General`, change `File Name` to your computers path to `Documents\My ABC Files\PDFs\`. On the right hand side replace `<smarttitle>` with `<title>`. Sample `C:\Users\<username>\OneDrive - <business name>\Documents\My ABC Files\PDFs\<title>.pdf`. Uncheck all check boxes below.
+6. Under `Dialogs` select `Never` for showing `Save As` and `Settings` Dialog.
+7. Under `Actions` select `No` for opening documents after creation. 
+
 ## WIN2PDF
 
-WIN2PDF can be configured to function with ABC, and is quite fast.
+WIN2PDF can be configured to function with ABC and is quite fast.
 
 ### Using WIN2PDF
 
