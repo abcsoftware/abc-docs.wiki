@@ -19,7 +19,7 @@ Here is a site that can be used to check the status of a port.  https://www.youg
 
 ## LAN Access Only
 1. If company public URLs and network DNS records are configured correctly, the server should "just work" out of the box. Caddy will generate a self-signed certificate on the fly.
-1. Copy the `caddy\pki\authorities\local\root.crt` (example: `C:\ABC Software\ABC Server Core 17\caddy\pki\authorities\local`) to each client machine and double click it to import it into User (or local machine) > Trusted Root Certification Authorities.
+1. Copy the `caddy\pki\authorities\local\root.crt` (example path: `C:\ABC Software\ABC Server Core 17\caddy\pki\authorities\local`) to each client machine and double click it to import it into User (or local machine) > Trusted Root Certification Authorities.
     - You can also download the root certificate from the `_debug/caddy`. You will have to first bypass the security warning to be able to access the page. After trusting the certificate, browsers seem to cache stuff and it won't show trusted right away, a hard refresh, restart the browser or passage of time may be necessary.
 
 ## Full Caddy Configuration in `appconfig.json`
