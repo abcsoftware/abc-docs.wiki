@@ -9,7 +9,7 @@ Receipt printers can also be configured as direct printers. Set up a port in the
 
 [Star TSP-600 series ABC driver](http://www.abcsoftware.us/downloads/tsp600.742)
 
-###STAR MCP30 as set up at Clay Book Store
+###STAR MCP30
 A common fix for mC-Print3 (MCP30) print jobs that do not close automatically is to disable the "Monitor Job End" setting in the printer's driver properties
 . This issue often occurs when the printer's status monitoring gets stuck, which keeps the job active in the queue. 
 Solution for Windows computers
