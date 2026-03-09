@@ -13,6 +13,6 @@ A scanner decodes the bar code and "types" the bar code on a "virtual" keyboard 
 1. Make sure the 0 file is set up correctly for the user you are using the scanner on
 2. Program the scanner using the downloadable programming sheets found [here.](https://www.abcsoftware.us/Tools/Installers/BarCoding)
 3. When this is completed some scanners will work correctly. If ABC is not reading it correctly go to the Settings>Advanced Setup Options in your ABC client. There will be a checkbox in the lower left part of the window that says "Use Legacy Key Handler". Check, or uncheck, this box and see if the problem is resolved.
-4. On Motorola Symbol LS4278 we have had issues with the scanner not being connected to the cradle. The barcode will not scan, even into Notepad. Scan the restore defaults on the programming sheet, and then find the barcode in the cradle and scan that. Resume scanning the programming sheet. 
+4. On Motorola Symbol LS4278 and Zebra DS22 models we have had issues with the scanner not being connected to the cradle. The barcode will not scan, even into Notepad. Scan the restore defaults on the programming sheet, and then find the barcode in the cradle and scan that. Resume scanning the programming sheet. 
 
 
