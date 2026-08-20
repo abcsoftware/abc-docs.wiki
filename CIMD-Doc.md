@@ -1,5 +1,5 @@
 {
-  "client_id": "https://your-public-domain.com/mcp-inspector.json",
+  "client_id": "https://github.com/abcsoftware/abc-docs/wiki/CIMD-Doc",
   "client_name": "MCP Inspector",
   "redirect_uris": [
     "http://127.0.0.1:6274/oauth/callback",
