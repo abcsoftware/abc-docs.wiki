@@ -1,5 +1,5 @@
 {
-  "client_id": ""client_id": "https://raw.githubusercontent.com/wiki/abcsoftware/abc-docs/CIMD-Doc.md"",
+  "client_id": "https://raw.githubusercontent.com/wiki/abcsoftware/abc-docs/CIMD-Doc.md",
   "client_name": "MCP Inspector",
   "redirect_uris": [
     "http://127.0.0.1:6274/oauth/callback",
